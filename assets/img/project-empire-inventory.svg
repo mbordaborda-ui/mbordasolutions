@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Empire Inventory: aplicación privada de administración de inventario y activos">
+  <defs>
+    <linearGradient id="ei-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1a16"/><stop offset="0.55" stop-color="#081210"/><stop offset="1" stop-color="#050b0a"/>
+    </linearGradient>
+    <linearGradient id="ei-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="rgba(255,255,255,0.06)"/><stop offset="1" stop-color="rgba(255,255,255,0.02)"/>
+    </linearGradient>
+    <linearGradient id="ei-lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e2ff8e"/><stop offset="1" stop-color="#a8d92f"/>
+    </linearGradient>
+    <filter id="ei-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#ei-bg)"/>
+  <ellipse cx="930" cy="210" rx="300" ry="180" fill="#caf24b" opacity="0.12" filter="url(#ei-glow)"/>
+  <g stroke="rgba(202,242,75,0.055)">
+    <path d="M0 160h1200M0 320h1200M0 480h1200M0 640h1200"/>
+    <path d="M200 0v800M400 0v800M600 0v800M800 0v800M1000 0v800"/>
+  </g>
+
+  <!-- Ventana -->
+  <g transform="translate(78 68)">
+    <rect width="1044" height="664" rx="22" fill="rgba(7,16,14,0.86)" stroke="rgba(202,242,75,0.16)"/>
+    <rect width="1044" height="54" rx="22" fill="rgba(255,255,255,0.035)"/>
+    <rect y="38" width="1044" height="16" fill="rgba(255,255,255,0.035)"/>
+    <circle cx="28" cy="27" r="6" fill="#ff6a5a"/><circle cx="50" cy="27" r="6" fill="#ffc14d"/><circle cx="72" cy="27" r="6" fill="#caf24b"/>
+    <text x="104" y="33" font-family="ui-monospace, monospace" font-size="13" fill="rgba(226,255,142,0.5)">empire.inventory — panel de activos</text>
+    <text x="1004" y="33" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="rgba(255,255,255,0.32)">RLS · SEGURO</text>
+
+    <!-- Sidebar -->
+    <rect y="54" width="208" height="610" fill="rgba(0,0,0,0.22)"/>
+    <g transform="translate(24 88)" font-family="Inter, system-ui, sans-serif">
+      <rect width="152" height="44" rx="12" fill="rgba(202,242,75,0.13)" stroke="rgba(202,242,75,0.22)"/>
+      <rect x="14" y="13" width="18" height="18" rx="5" fill="url(#ei-lime)"/>
+      <text x="44" y="29" font-size="13" font-weight="600" fill="#e8ffd0">Inventario</text>
+
+      <text x="4" y="86" font-size="11" letter-spacing="1.6" fill="rgba(255,255,255,0.28)">GESTIÓN</text>
+      <g font-size="13" fill="rgba(255,255,255,0.58)">
+        <text x="4" y="116">Colaboradores</text>
+        <text x="4" y="148">Asignaciones</text>
+        <text x="4" y="180">Actas y paz y salvo</text>
+        <text x="4" y="212">Reportes de cambio</text>
+      </g>
+      <text x="4" y="260" font-size="11" letter-spacing="1.6" fill="rgba(255,255,255,0.28)">SISTEMA</text>
+      <g font-size="13" fill="rgba(255,255,255,0.58)">
+        <text x="4" y="290">Seguridad y RLS</text>
+        <text x="4" y="322">Chatbot IA</text>
+        <text x="4" y="354">Apariencia</text>
+      </g>
+    </g>
+    <g transform="translate(24 590)">
+      <circle cx="16" cy="16" r="16" fill="#202b27"/>
+      <text x="42" y="14" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" fill="#fff">Miguel Borda</text>
+      <text x="42" y="31" font-family="Inter, system-ui, sans-serif" font-size="11" fill="rgba(255,255,255,0.36)">Administrador</text>
+    </g>
+
+    <!-- Contenido -->
+    <g transform="translate(240 92)" font-family="Inter, system-ui, sans-serif">
+      <text x="0" y="12" font-size="12" letter-spacing="2" fill="rgba(202,242,75,0.7)">EMPIRE INTERNATIONAL</text>
+      <text x="0" y="52" font-size="34" font-weight="800" fill="#f2fff0" letter-spacing="-1">Inventario general</text>
+      <text x="0" y="78" font-size="14" fill="rgba(255,255,255,0.42)">Control de activos, asignaciones y trazabilidad en tiempo real.</text>
+
+      <!-- KPIs -->
+      <g transform="translate(0 108)">
+        <rect width="236" height="98" rx="14" fill="url(#ei-panel)" stroke="rgba(255,255,255,0.09)"/>
+        <text x="20" y="28" font-size="11" letter-spacing="1.4" fill="rgba(255,255,255,0.38)">ACTIVOS TOTALES</text>
+        <text x="20" y="68" font-size="34" font-weight="800" fill="#f2fff0">1 284</text>
+        <text x="20" y="86" font-size="11" fill="#caf24b">+48 este mes</text>
+
+        <rect x="252" width="236" height="98" rx="14" fill="url(#ei-panel)" stroke="rgba(255,255,255,0.09)"/>
+        <text x="272" y="28" font-size="11" letter-spacing="1.4" fill="rgba(255,255,255,0.38)">ASIGNADOS</text>
+        <text x="272" y="68" font-size="34" font-weight="800" fill="#f2fff0">962</text>
+        <text x="272" y="86" font-size="11" fill="rgba(255,255,255,0.32)">74.9% del total</text>
+
+        <rect x="504" width="236" height="98" rx="14" fill="url(#ei-panel)" stroke="rgba(255,255,255,0.09)"/>
+        <text x="524" y="28" font-size="11" letter-spacing="1.4" fill="rgba(255,255,255,0.38)">PENDIENTES</text>
+        <text x="524" y="68" font-size="34" font-weight="800" fill="#ffb45e">23</text>
+        <text x="524" y="86" font-size="11" fill="rgba(255,255,255,0.32)">Actas por firmar</text>
+      </g>
+
+      <!-- Tabla -->
+      <g transform="translate(0 232)">
+        <rect width="744" height="314" rx="16" fill="url(#ei-panel)" stroke="rgba(255,255,255,0.09)"/>
+        <text x="22" y="34" font-size="14" font-weight="600" fill="#f2fff0">Activos recientes</text>
+        <rect x="590" y="18" width="132" height="30" rx="15" fill="rgba(202,242,75,0.12)" stroke="rgba(202,242,75,0.25)"/>
+        <text x="614" y="38" font-size="11" fill="#dfffaa">+ Nuevo activo</text>
+
+        <g font-size="10.5" letter-spacing="1" fill="rgba(255,255,255,0.3)">
+          <text x="22" y="70">ACTIVO</text><text x="300" y="70">SERIE</text><text x="470" y="70">ASIGNADO A</text><text x="636" y="70">ESTADO</text>
+        </g>
+        <path d="M22 82h700" stroke="rgba(255,255,255,0.08)"/>
+
+        <g font-size="12" fill="rgba(255,255,255,0.72)">
+          <circle cx="32" cy="112" r="8" fill="#caf24b" opacity="0.7"/><text x="50" y="116">MacBook Pro 14”</text><text x="300" y="116" fill="rgba(255,255,255,0.4)">MBP-2026-014</text><text x="470" y="116">Laura Gómez</text>
+          <rect x="630" y="101" width="76" height="22" rx="11" fill="rgba(202,242,75,0.12)"/><text x="646" y="116" font-size="10" fill="#caf24b">ASIGNADO</text>
+
+          <circle cx="32" cy="156" r="8" fill="#7ab8ff" opacity="0.7"/><text x="50" y="160">Dell Latitude 5440</text><text x="300" y="160" fill="rgba(255,255,255,0.4)">DL-2025-088</text><text x="470" y="160">Carlos Ruiz</text>
+          <rect x="630" y="145" width="76" height="22" rx="11" fill="rgba(202,242,75,0.12)"/><text x="646" y="160" font-size="10" fill="#caf24b">ASIGNADO</text>
+
+          <circle cx="32" cy="200" r="8" fill="#ffb45e" opacity="0.7"/><text x="50" y="204">Monitor LG UltraWide</text><text x="300" y="204" fill="rgba(255,255,255,0.4)">LG-34-021</text><text x="470" y="204">Sin asignar</text>
+          <rect x="630" y="189" width="76" height="22" rx="11" fill="rgba(255,180,94,0.12)"/><text x="650" y="204" font-size="10" fill="#ffb45e">DISPONIBLE</text>
+
+          <circle cx="32" cy="244" r="8" fill="#ff7a6b" opacity="0.7"/><text x="50" y="248">iPhone 15 Pro</text><text x="300" y="248" fill="rgba(255,255,255,0.4)">IP-15-033</text><text x="470" y="248">Ana Torres</text>
+          <rect x="630" y="233" width="76" height="22" rx="11" fill="rgba(255,122,107,0.12)"/><text x="650" y="248" font-size="10" fill="#ff9d92">REVISIÓN</text>
+        </g>
+        <path d="M22 266h700" stroke="rgba(255,255,255,0.06)"/>
+        <text x="22" y="292" font-size="11" fill="rgba(255,255,255,0.32)">Mostrando 4 de 1 284 activos</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Etiqueta privada -->
+  <g transform="translate(942 26)">
+    <rect width="190" height="46" rx="23" fill="rgba(202,242,75,0.12)" stroke="rgba(202,242,75,0.35)"/>
+    <circle cx="28" cy="23" r="5" fill="#caf24b"/>
+    <text x="44" y="28" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#dfffaa">PROYECTO PRIVADO</text>
+  </g>
+</svg>

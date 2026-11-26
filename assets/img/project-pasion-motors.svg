@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Pasion Motors: tienda virtual de automoción con experiencia inmersiva">
+  <defs>
+    <radialGradient id="pm-bg" cx="52%" cy="34%" r="82%">
+      <stop offset="0" stop-color="#26100f"/><stop offset="0.52" stop-color="#120b0b"/><stop offset="1" stop-color="#070708"/>
+    </radialGradient>
+    <linearGradient id="pm-car" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3d43"/><stop offset="0.52" stop-color="#17191d"/><stop offset="1" stop-color="#0a0b0d"/>
+    </linearGradient>
+    <linearGradient id="pm-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5a4d"/><stop offset="1" stop-color="#b71d17"/>
+    </linearGradient>
+    <linearGradient id="pm-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5a4d" stop-opacity="0.34"/><stop offset="1" stop-color="#ff5a4d" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="pm-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#pm-bg)"/>
+  <ellipse cx="600" cy="650" rx="520" ry="120" fill="url(#pm-floor)" opacity="0.6"/>
+
+  <!-- Rejilla de piso -->
+  <g stroke="rgba(255,255,255,0.05)">
+    <path d="M0 560h1200M0 610h1200M0 670h1200M0 740h1200"/>
+    <path d="M150 470l-120 330M370 470l-50 330M600 470v330M830 470l50 330M1050 470l120 330"/>
+  </g>
+
+  <!-- Brillo trasero -->
+  <ellipse cx="600" cy="410" rx="330" ry="120" fill="#ff5a4d" opacity="0.22" filter="url(#pm-glow)"/>
+
+  <!-- Coche -->
+  <g transform="translate(600 428)">
+    <!-- carrocería -->
+    <path d="M-380 44 Q-360 -18 -268 -34 L-176 -52 Q-70 -122 42 -122 Q150 -120 210 -54 L312 -38 Q372 -24 386 30 L392 74 L-388 74 Q-392 58 -380 44Z" fill="url(#pm-car)" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+    <!-- techo -->
+    <path d="M-160 -50 Q-64 -108 40 -108 Q136 -106 196 -52Z" fill="#090a0c" stroke="rgba(255,255,255,0.1)"/>
+    <!-- vidrios -->
+    <path d="M-150 -54 Q-72 -96 12 -96 L12 -56Z" fill="rgba(120,180,220,0.16)"/>
+    <path d="M28 -96 Q112 -94 180 -56 L28 -56Z" fill="rgba(120,180,220,0.12)"/>
+    <!-- línea lateral -->
+    <path d="M-388 34h780" stroke="#ff5a4d" stroke-width="3" opacity="0.75"/>
+    <path d="M-330 12h620" stroke="rgba(255,255,255,0.14)" stroke-width="2"/>
+    <!-- faros -->
+    <path d="M330 -14h44q14 0 16 12l4 16h-58Z" fill="#ffd9c9" opacity="0.9"/>
+    <path d="M-380 -6h-16q-8 0-8 10l2 12h26Z" fill="#ff5a4d"/>
+    <!-- ruedas -->
+    <g>
+      <circle cx="-238" cy="74" r="78" fill="#0a0a0c" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+      <circle cx="-238" cy="74" r="46" fill="#17191e"/>
+      <circle cx="-238" cy="74" r="22" fill="url(#pm-red)"/>
+      <g stroke="rgba(255,255,255,0.35)" stroke-width="2"><path d="M-282 74h88M-238 30v88M-269 43l62 62M-269 105l62-62"/></g>
+    </g>
+    <g>
+      <circle cx="248" cy="74" r="78" fill="#0a0a0c" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+      <circle cx="248" cy="74" r="46" fill="#17191e"/>
+      <circle cx="248" cy="74" r="22" fill="url(#pm-red)"/>
+      <g stroke="rgba(255,255,255,0.35)" stroke-width="2"><path d="M204 74h88M248 30v88M217 43l62 62M217 105l62-62"/></g>
+    </g>
+    <!-- sombra -->
+    <ellipse cx="0" cy="104" rx="400" ry="30" fill="#000" opacity="0.5"/>
+  </g>
+
+  <!-- Texto -->
+  <g font-family="Manrope, system-ui, sans-serif" text-anchor="middle">
+    <text x="600" y="118" fill="#ff5a4d" font-size="17" font-weight="700" letter-spacing="9">PASION MOTORS</text>
+    <text x="600" y="212" fill="#f7f2ee" font-size="92" font-weight="800" letter-spacing="-4">THE GARAGE</text>
+    <text x="600" y="252" fill="rgba(247,242,238,0.56)" font-size="19" font-weight="500" letter-spacing="1">Vive la cultura motor. Configura, descubre y compra.</text>
+  </g>
+
+  <!-- HUD inferior -->
+  <g font-family="ui-monospace, monospace" font-size="14" font-weight="600">
+    <rect x="72" y="686" width="226" height="54" rx="27" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.13)"/>
+    <circle cx="104" cy="713" r="5" fill="#caf24b"/>
+    <text x="120" y="719" fill="#f7f2ee">SCROLL DINÁMICO</text>
+    <rect x="902" y="686" width="226" height="54" rx="27" fill="rgba(255,90,77,0.14)" stroke="rgba(255,90,77,0.4)"/>
+    <text x="930" y="719" fill="#ffb4a8">MERCADO PAGO</text>
+  </g>
+</svg>

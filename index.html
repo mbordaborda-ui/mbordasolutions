@@ -1,0 +1,1933 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F5F5F2" />
+
+  <!-- =========================================================
+       SEO  ·  EDIT: nombre, descripción, URL y redes
+       ========================================================= -->
+  <title>Miguel Borda</title>
+  <meta name="description" content="Portafolio de Miguel Borda, desarrollador de software Full Stack. Juegos móviles, e-commerce, paneles administrativos, sistemas de inventario y asistentes con IA. Disponible para empresas." />
+  <meta name="author" content="Miguel Borda" />
+  <meta name="keywords" content="desarrollador de software, desarrollador full stack, portafolio, juegos móviles, e-commerce, Mercado Pago, paneles administrativos, sistemas de inventario, automatización de procesos, APIs, bases de datos, chatbot con IA, React, Supabase, CV" />
+  <link rel="canonical" href="https://tudominio.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:title" content="Miguel Borda — Desarrollador de Software Full Stack" />
+  <meta property="og:description" content="Desarrollo de software Full Stack enfocado en automatización y solución de procesos. Disponible para empresas." />
+  <meta property="og:url" content="https://tudominio.com/" />
+  <meta property="og:image" content="assets/img/og-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Miguel Borda — Desarrollador de Software Full Stack" />
+  <meta name="twitter:description" content="Software Full Stack · Automatización y solución de procesos." />
+  <meta name="twitter:image" content="assets/img/og-cover.svg" />
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+
+  <!-- Tipografía -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=35" />
+  <link rel="stylesheet" href="assets/css/intro.css?v=11" />
+
+  <!-- Marca de JS activo (evita parpadeo en las animaciones de scroll) -->
+  <script>document.documentElement.classList.add("js");</script>
+
+  <!-- =========================================================
+       Datos estructurados (JSON-LD)  ·  EDIT
+       ========================================================= -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Miguel Borda",
+    "jobTitle": "Desarrollador de Software Full Stack",
+    "url": "https://tudominio.com/",
+    "email": "mailto:mbordaborda@gmail.com",
+    "sameAs": [
+      "https://github.com/mbordaborda-ui",
+      "https://www.linkedin.com/in/miguel-angel-borda-angarita-1b5813333/"
+    ],
+    "knowsAbout": ["Desarrollo Full Stack", "Juegos móviles", "E-commerce", "Paneles administrativos", "Automatización de procesos", "APIs REST", "Bases de datos SQL", "Seguridad RLS", "Asistentes con IA"]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido principal</a>
+
+  <!-- =========================================================
+       INTRO · PANTALLA DE INICIO (si no hay JS, no se muestra)
+       ========================================================= -->
+  <section class="intro" id="intro" hidden aria-label="Pantalla de inicio del portafolio">
+    <div class="intro__grid" aria-hidden="true"></div>
+    <div class="intro__blob intro__blob--a" aria-hidden="true"></div>
+    <div class="intro__blob intro__blob--b" aria-hidden="true"></div>
+    <div class="intro__noise" aria-hidden="true"></div>
+
+    <!-- Portátil 3D ORIGINAL (se monta aquí; no se modifica el modelo) -->
+    <div class="intro__3d" id="intro-3d" aria-hidden="true"></div>
+
+    <header class="intro__top">
+      <div class="intro__brand" aria-hidden="true">
+        <span class="intro__mark">MB</span>
+        <span class="intro__sys">MIGUEL BORDA</span>
+      </div>
+      <span class="intro__chip"><i aria-hidden="true"></i> Disponible para empresas</span>
+      <button class="intro__skip" type="button" data-intro-skip>
+        Saltar intro <kbd>Esc</kbd>
+      </button>
+    </header>
+
+    <div class="intro__stage">
+      <div class="intro__copy">
+        <p class="intro__kicker">Portafolio interactivo · 2026</p>
+        <p class="intro__title">MIGUEL<br /><span>BORDA</span></p>
+        <p class="intro__role">Desarrollador de Software Full Stack</p>
+        <p class="intro__quote">«No solo escribo código. Transformo problemas reales en soluciones digitales»</p>
+
+        <div class="intro__actions">
+          <button class="intro__cta" id="intro-enter" type="button">
+            VER PORTAFOLIO
+            <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+          </button>
+        </div>
+        <p class="intro__hint">Pulsa <kbd>Enter</kbd> o haz clic para iniciar</p>
+      </div>
+
+      <div class="intro__device" aria-hidden="true">
+        <div class="device">
+          <div class="device__glow"></div>
+
+          <div class="device__lid">
+            <svg viewBox="0 0 640 400" role="presentation" focusable="false">
+              <defs>
+                <linearGradient id="lidMetal" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#43464e" />
+                  <stop offset="0.32" stop-color="#24262b" />
+                  <stop offset="1" stop-color="#0c0d0f" />
+                </linearGradient>
+                <linearGradient id="screenBg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffffff" />
+                  <stop offset="0.55" stop-color="#fbfff2" />
+                  <stop offset="1" stop-color="#f1f8e4" />
+                </linearGradient>
+                <radialGradient id="screenGlow" cx="50%" cy="36%" r="62%">
+                  <stop offset="0" stop-color="#caf24b" stop-opacity="0.18" />
+                  <stop offset="1" stop-color="#caf24b" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="mbGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#0b0b0c" />
+                  <stop offset="0.5" stop-color="#0b0b0c" />
+                  <stop offset="1" stop-color="#0b0b0c" />
+                </linearGradient>
+                <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#8fb71d" stop-opacity="0" />
+                  <stop offset="0.5" stop-color="#8fb71d" stop-opacity="0.1" />
+                  <stop offset="1" stop-color="#8fb71d" stop-opacity="0" />
+                </linearGradient>
+                <clipPath id="screenClip">
+                  <rect x="26" y="26" width="588" height="348" rx="7" />
+                </clipPath>
+              </defs>
+
+              <rect x="0" y="0" width="640" height="400" rx="24" fill="url(#lidMetal)" />
+              <rect x="1.5" y="1.5" width="637" height="397" rx="22.5" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+              <rect x="12" y="12" width="616" height="376" rx="15" fill="#050506" />
+              <rect x="26" y="26" width="588" height="348" rx="7" fill="url(#screenBg)" />
+
+              <g clip-path="url(#screenClip)">
+                <rect x="26" y="26" width="588" height="348" fill="url(#screenGlow)" />
+
+                <g stroke="rgba(143,183,29,0.16)" stroke-width="1">
+                  <path d="M26 84h588M26 140h588M26 196h588M26 252h588M26 308h588" />
+                  <path d="M120 26v348M240 26v348M360 26v348M480 26v348" />
+                </g>
+
+                <text x="320" y="196" text-anchor="middle" font-family="Manrope, system-ui, sans-serif" font-size="92" font-weight="800" letter-spacing="-4" fill="url(#mbGrad)">MB</text>
+                <text x="320" y="234" text-anchor="middle" font-family="Manrope, system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="6" fill="#0b0b0c">MIGUEL BORDA</text>
+                <text x="320" y="254" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" letter-spacing="4" fill="rgba(11,11,12,0.55)">FULL STACK DEVELOPER</text>
+
+                <g font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.5">
+                  <text x="48" y="318" fill="rgba(11,11,12,0.5)">&gt; initializing portfolio</text>
+                  <text x="48" y="334" fill="rgba(11,11,12,0.45)">&gt; loading modules 06/06</text>
+                  <text x="48" y="350" fill="#3f6500">&gt; status: ready</text>
+                </g>
+
+                <rect class="screen-scan" x="26" y="26" width="588" height="80" fill="url(#scanGrad)" />
+              </g>
+
+              <circle cx="320" cy="19.5" r="2.2" fill="#08090a" />
+              <path d="M18 20h60" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <div class="device__deck" aria-hidden="true">
+            <svg viewBox="0 0 680 250" role="presentation" focusable="false">
+              <defs>
+                <linearGradient id="deckGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#43464e" />
+                  <stop offset="0.28" stop-color="#25272c" />
+                  <stop offset="1" stop-color="#0a0b0d" />
+                </linearGradient>
+                <linearGradient id="keyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#2b2d33" />
+                  <stop offset="1" stop-color="#17181c" />
+                </linearGradient>
+                <linearGradient id="padGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#1c1e22" />
+                  <stop offset="1" stop-color="#121316" />
+                </linearGradient>
+                <pattern id="keyPattern" x="88" y="18" width="36" height="28" patternUnits="userSpaceOnUse">
+                  <rect x="1.5" y="1.6" width="33" height="21" rx="4" fill="url(#keyGrad)" stroke="rgba(255,255,255,0.075)" stroke-width="1" />
+                </pattern>
+                <radialGradient id="deckGlow" cx="50%" cy="52%" r="62%">
+                  <stop offset="0" stop-color="#caf24b" stop-opacity="0.5" />
+                  <stop offset="0.7" stop-color="#caf24b" stop-opacity="0.12" />
+                  <stop offset="1" stop-color="#caf24b" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="deckEdge" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="rgba(255,255,255,0)" />
+                  <stop offset="0.5" stop-color="rgba(255,255,255,0.3)" />
+                  <stop offset="1" stop-color="rgba(255,255,255,0)" />
+                </linearGradient>
+              </defs>
+
+              <path d="M36 2h608q12 0 14 14l18 212q2 16-14 16H18q-16 0-14-16l18-212Q24 2 36 2Z" fill="url(#deckGrad)" />
+              <path d="M52 10h576q9 0 10 10l16 198q1 12-11 12H37q-12 0-11-12l16-198q1-10 10-10Z" fill="#0c0d10" />
+
+              <path class="deck__glow" d="M62 18h556l14 196H48Z" fill="url(#deckGlow)" />
+
+              <g opacity="0.98">
+                <rect x="88" y="18" width="504" height="24" fill="url(#keyPattern)" />
+                <rect x="88" y="46" width="504" height="24" fill="url(#keyPattern)" />
+                <rect x="88" y="74" width="504" height="24" fill="url(#keyPattern)" />
+                <rect x="88" y="102" width="504" height="24" fill="url(#keyPattern)" />
+                <rect x="88" y="130" width="504" height="24" fill="url(#keyPattern)" />
+              </g>
+
+              <rect x="268" y="130" width="144" height="24" rx="4" fill="url(#keyGrad)" stroke="rgba(255,255,255,0.09)" stroke-width="1" />
+
+              <rect x="252" y="170" width="176" height="46" rx="9" fill="url(#padGrad)" stroke="rgba(255,255,255,0.09)" stroke-width="1" />
+              <rect x="258" y="176" width="164" height="34" rx="6" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
+
+              <path d="M22 4h636" stroke="url(#deckEdge)" stroke-width="1.4" stroke-linecap="round" />
+              <rect x="304" y="224" width="72" height="6" rx="3" fill="#050506" opacity="0.9" />
+              <circle cx="54" cy="226" r="2" fill="#caf24b" opacity="0.95" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="intro__foot">
+      <span>React · TypeScript · Node · C#</span>
+      <span>Entorno interactivo</span>
+    </footer>
+
+    <div class="intro__boot" aria-hidden="true">
+      <div class="boot__scanlines"></div>
+      <div class="boot__glow"></div>
+      <div class="boot__inner">
+        <p class="boot__kicker">Iniciando entorno</p>
+        <h2 class="boot__title" data-text="MIGUEL BORDA">MIGUEL BORDA</h2>
+        <div class="boot__bar"><span class="boot__fill"></span></div>
+        <div class="boot__log">
+          <p>&gt; montando escena 3D</p>
+          <p>&gt; cargando módulos 06/06</p>
+          <p>&gt; sistema listo</p>
+        </div>
+      </div>
+      <span class="boot__hint">Esc para saltar</span>
+      <span class="boot__version">MIGUEL BORDA · 2026</span>
+    </div>
+
+    <div class="intro__flash" aria-hidden="true"></div>
+  </section>
+
+  <!-- =========================================================
+       HOJA DE VIDA ATS (SOLO IMPRESIÓN / PDF)
+       ========================================================= -->
+  <article class="print-cv print-cv--es print-only" aria-hidden="true" lang="es">
+    <header class="cv-head">
+      <div class="cv-head__top">
+        <h1>Miguel Ángel Borda Angarita</h1>
+        <div class="cv-head__meta">
+          <div class="cv-head__meta-row">
+            <span class="cv-head__year">CV · 2026</span>
+            <a class="cv-portfolio-btn" href="https://mbordasolutions.netlify.app/" target="_blank" rel="noopener noreferrer">Abrir portafolio digital ↗</a>
+          </div>
+          <span class="cv-portfolio-hint">Haz clic para abrir el portafolio digital</span>
+        </div>
+      </div>
+      <p class="cv-role">Desarrollador de Software Full Stack</p>
+      <p class="cv-tagline">Aplicaciones web · E-commerce · Automatización con IA</p>
+
+      <ul class="cv-contact-list">
+        <li><strong>Teléfono:</strong> <a href="tel:+573105552214">+57 310 555 2214</a></li>
+        <li><strong>Correo:</strong> <a href="mailto:mbordaborda@gmail.com">mbordaborda@gmail.com</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/mbordaborda-ui">github.com/mbordaborda-ui</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/miguel-angel-borda-angarita-1b5813333/">linkedin.com/in/miguel-angel-borda-angarita-1b5813333</a></li>
+      </ul>
+
+      <p class="cv-availability">
+        Disponible para trabajo remoto, híbrido o presencial · Abierto a oportunidades Full Stack y Junior
+      </p>
+    </header>
+
+<section class="cv-section">
+      <h2>Perfil profesional</h2>
+      <p>
+        Desarrollador Full Stack con experiencia en aplicaciones web, e-commerce, sistemas
+        administrativos y automatización de procesos. Construyo soluciones de punta a punta:
+        requerimientos, arquitectura, frontend y backend, modelado de datos, seguridad y despliegue.
+        En Empire International desarrollé un sistema de inventario y automatización documental con RLS
+        y chatbot de IA. También diseño automatizaciones y sistemas que optimizan procesos operativos,
+        con enfoque en calidad técnica, seguridad y experiencia de usuario.
+      </p>
+    </section>
+
+<section class="cv-section">
+      <h2>Certificaciones</h2>
+      <ul class="cv-certs">
+        <li><strong>Foundational C# with Microsoft</strong> — Microsoft / freeCodeCamp · Ago 2026</li>
+        <li><strong>Desarrollo de Bases de Datos con SQL</strong> — SENA · May 2026 · 40 h</li>
+        <li><strong>Soporte de Manejo de Base de Datos SQL</strong> — SENA</li>
+        <li><strong>Aplicación de Herramientas Básicas de la Hoja de Cálculo Microsoft Excel</strong> — SENA · Ago 2026 · 32 h</li>
+        <li><strong>Manejo Intermedio de la Herramienta de Hojas de Cálculo Excel</strong> — SENA · Ago 2026 · 60 h</li>
+        <li><strong>Soporte de Manejo de Excel Básico e Intermedio</strong> — SENA</li>
+        <li><strong>Traditional Games and Cultural Heritage (Bilingual)</strong> — SENA · May 2026 · 16 h</li>
+      </ul>
+    </section>
+
+<section class="cv-section">
+      <h2>Habilidades técnicas</h2>
+      <ul class="cv-skills">
+        <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Tailwind CSS, diseño responsive, UI/UX y accesibilidad.</li>
+        <li><strong>Backend:</strong> Node.js, Python, C#, APIs REST, autenticación, integraciones y automatización de procesos.</li>
+        <li><strong>Bases de datos:</strong> PostgreSQL, Supabase, SQL, MySQL, RLS y modelado de datos.</li>
+        <li><strong>Herramientas:</strong> Git, GitHub, Netlify, Vercel, Figma, Postman, PWA y Mercado Pago.</li>
+        <li><strong>Automatización:</strong> diseño de automatizaciones de procesos y sistemas, flujos documentales, scripts e integraciones.</li>
+        <li><strong>IA aplicada:</strong> integración de asistentes y chatbots, ingeniería de prompts y automatización documental.</li>
+        <li><strong>Metodologías:</strong> Scrum, Kanban, Clean Code, code review, documentación técnica y testing.</li>
+        <li><strong>Competencias:</strong> liderazgo, comunicación asertiva, trabajo en equipo, resolución de problemas y responsabilidad profesional.</li>
+      </ul>
+    </section>
+
+<section class="cv-section">
+      <h2>Logros destacados</h2>
+      <ul class="cv-strengths">
+        <li>Sistema de inventario, automatización documental y de procesos para Empire International.</li>
+        <li>Dos e-commerce desplegados con checkout y panel administrativo.</li>
+        <li>Juego web/móvil y PWA de productividad publicados en línea.</li>
+      </ul>
+    </section>
+
+<section class="cv-section">
+      <h2>Formación académica</h2>
+
+      <article class="cv-item cv-item--compact">
+        <div class="cv-item__head">
+          <h3>Técnico en Programación de Software</h3>
+          <span>En curso · Finaliza 07/2027</span>
+        </div>
+        <p class="cv-item__sub">SENA · Colombia</p>
+      </article>
+
+      <article class="cv-item cv-item--compact">
+        <div class="cv-item__head">
+          <h3>Bachiller Académico</h3>
+          <span>2024</span>
+        </div>
+        <p class="cv-item__sub">I.E.M. Santiago Pérez</p>
+      </article>
+    </section>
+
+<section class="cv-section">
+      <h2>Idiomas y disponibilidad</h2>
+      <p><strong>Idiomas:</strong> Español (nativo) · Inglés (intermedio).</p>
+      <p><strong>Disponibilidad:</strong> remoto, híbrido o presencial · Abierto a roles Full Stack y Junior.</p>
+    </section>
+
+<section class="cv-section">
+      <h2>Fortalezas</h2>
+      <ul class="cv-strengths">
+        <li>Pensamiento analítico y resolución de problemas técnicos.</li>
+        <li>Comunicación clara con equipos técnicos y no técnicos.</li>
+        <li>Autonomía, responsabilidad y aprendizaje continuo.</li>
+        <li>Orientación a la calidad, la seguridad y la experiencia de usuario.</li>
+      </ul>
+    </section>
+
+<section class="cv-section cv-section--break">
+      <h2>Experiencia</h2>
+
+      <article class="cv-item">
+        <div class="cv-item__head">
+          <h3>Desarrollador de Software · Sistemas y Automatización</h3>
+          <span>Jul 2026 — Ene 2027</span>
+        </div>
+        <p class="cv-item__sub">Empire International · Chía, Colombia</p>
+        <ul>
+          <li>Desarrollé una app interna de activos e inventario: colaboradores, asignación de equipos, actas, paz y salvo, reportes y correos de seguridad.</li>
+          <li>Automaticé documentos y códigos de recuperación, eliminando tareas manuales y centralizando la operación.</li>
+          <li>Implementé autenticación, roles y RLS en PostgreSQL/Supabase, con base protegida y trazabilidad de movimientos.</li>
+          <li>Diseñé automatizaciones de procesos y sistemas para reducir tareas manuales y mejorar la operación interna.</li>
+          <li>Integré un chatbot con IA para consultar activos, políticas y procesos internos en lenguaje natural.</li>
+          <li>Construí una interfaz responsive con temas personalizables y modo oscuro, orientada a la operación diaria.</li>
+        </ul>
+        <p class="cv-item__stack"><strong>Stack:</strong> HTML5 · CSS3 · JavaScript · Supabase · PostgreSQL · RLS · IA · Git</p>
+      </article>
+
+      <article class="cv-item">
+        <div class="cv-item__head">
+          <h3>Desarrollador Full Stack · Proyecto personal</h3>
+          <span>2026</span>
+        </div>
+        <p class="cv-item__sub">Pasion Motors · E-commerce de automoción · pasionmotorscol.netlify.app</p>
+        <ul>
+          <li>Construí una tienda virtual con experiencia inmersiva, catálogo con tallas, stock en tiempo real y checkout con Mercado Pago.</li>
+          <li>Desarrollé el panel administrativo para productos, precios, fondos e imágenes, además de correos automatizados y recuperación de contraseña.</li>
+          <li>Implementé carrito inteligente con promociones, descuento automático de stock y base de datos protegida.</li>
+        </ul>
+        <p class="cv-item__stack"><strong>Stack:</strong> JavaScript · Supabase · PostgreSQL · Mercado Pago · Netlify</p>
+      </article>
+    </section>
+
+<section class="cv-section">
+      <h2>Experiencia complementaria</h2>
+
+      <article class="cv-item cv-item--compact">
+        <div class="cv-item__head">
+          <h3>Asesor Comercial y de Servicio</h3>
+          <span>Sep 2021 — Nov 2024</span>
+        </div>
+        <p class="cv-item__sub">GM Seguros · Venta consultiva, atención al cliente, caja y reportes. Competencias clave: comunicación asertiva, servicio al cliente y trabajo en equipo.</p>
+      </article>
+
+      <article class="cv-item cv-item--compact">
+        <div class="cv-item__head">
+          <h3>Auxiliar de Servicio al Cliente</h3>
+          <span>Dic 2024 — Abr 2025</span>
+        </div>
+        <p class="cv-item__sub">Jennos Pizza · Pedidos, caja y logística de domicilios. Competencias clave: servicio al cliente, comunicación asertiva, organización y trabajo en equipo.</p>
+      </article>
+
+      <article class="cv-item cv-item--compact">
+        <div class="cv-item__head">
+          <h3>Apoyo Administrativo · Equipos Básicos en Salud</h3>
+          <span>May 2025 — Dic 2025</span>
+        </div>
+        <p class="cv-item__sub">E.S.E. Hospital Universitario de La Samaritana · Ministerio de Salud. Atención a pacientes, apoyo administrativo y coordinación de contratistas a cargo. Competencias clave: liderazgo, comunicación asertiva y trabajo en equipo.</p>
+      </article>
+    </section>
+
+<section class="cv-section">
+      <h2>Proyectos personales</h2>
+
+      <article class="cv-project">
+        <div class="cv-project__head">
+          <h3>Saltitos</h3>
+          <span>Juego móvil y web · Android · iOS · Web</span>
+        </div>
+        <p>Runner con biomas dinámicos, sistema de poderes y habilidades especiales, monedas, tienda de skins y vehículos, accesorios aleatorios y progresión visual por partida.</p>
+        <p class="cv-project__meta"><strong>Stack:</strong> JavaScript · Canvas · PWA · Game design · <a href="https://saltitos.netlify.app">saltitos.netlify.app</a></p>
+      </article>
+
+      <article class="cv-project">
+        <div class="cv-project__head">
+          <h3>Foco 21</h3>
+          <span>Productividad · PWA</span>
+        </div>
+        <p>App de enfoque que convierte una intención en un bloque de tiempo real: temporizadores por actividad, progreso visible, seguimiento local e instalación como PWA en escritorio y móvil.</p>
+        <p class="cv-project__meta"><strong>Stack:</strong> JavaScript · PWA · localStorage · UI/UX · <a href="https://foco21.netlify.app">foco21.netlify.app</a></p>
+      </article>
+
+      <article class="cv-project">
+        <div class="cv-project__head">
+          <h3>Maison Aven</h3>
+          <span>E-commerce · Belleza</span>
+        </div>
+        <p>Página de ventas y tienda online de cuidado personal con catálogo, checkout con Mercado Pago, panel administrativo para pedidos y seguimiento de orden para el cliente sobre una base de datos protegida.</p>
+        <p class="cv-project__meta"><strong>Stack:</strong> JavaScript · Supabase · PostgreSQL · Mercado Pago · <a href="https://maisonaven.netlify.app">maisonaven.netlify.app</a></p>
+      </article>
+
+      <article class="cv-project">
+        <div class="cv-project__head">
+          <h3>El Parche Burguers</h3>
+          <span>E-commerce + comunidad</span>
+        </div>
+        <p>Tienda web para hamburguesería con constructor de productos en tiempo real, drops y promociones, sistema de puntos y niveles, reseñas con fotos y panel administrativo. Demo disponible bajo solicitud.</p>
+        <p class="cv-project__meta"><strong>Stack:</strong> JavaScript · Supabase · E-commerce · Gamificación</p>
+      </article>
+
+      <article class="cv-project">
+        <div class="cv-project__head">
+          <h3>Orion</h3>
+          <span>Asistente de escritorio con IA · Privado</span>
+        </div>
+        <p>Asistente tipo Jarvis para automatizar tareas cotidianas: control por voz, presets de enfoque, apertura de entornos completos de trabajo e interfaz HUD.</p>
+        <p class="cv-project__meta"><strong>Stack:</strong> IA · Automatización · Voz · Desktop</p>
+      </article>
+    </section>
+
+<section class="cv-section">
+      <h2>Referencias</h2>
+      <p>Referencias laborales y académicas disponibles a solicitud.</p>
+    </section>
+
+<footer class="cv-foot">
+      <p class="cv-contact">
+        Portafolio: mbordasolutions.netlify.app &nbsp;·&nbsp; GitHub: github.com/mbordaborda-ui &nbsp;·&nbsp;
+        LinkedIn: linkedin.com/in/miguel-angel-borda-angarita-1b5813333
+      </p>
+    </footer>
+  </article>
+
+
+  <!-- =========================================================
+       RESUME / CV ATS — ENGLISH VERSION (PRINT / PDF ONLY)
+       ========================================================= -->
+  <article class="print-cv print-cv--en print-only" aria-hidden="true" lang="en">
+    <header class="cv-head">
+      <div class="cv-head__top">
+        <h1>Miguel Ángel Borda Angarita</h1>
+        <div class="cv-head__meta">
+          <div class="cv-head__meta-row">
+            <span class="cv-head__year">CV · 2026</span>
+            <a class="cv-portfolio-btn" href="https://mbordasolutions.netlify.app/" target="_blank" rel="noopener noreferrer">Open digital portfolio ↗</a>
+          </div>
+          <span class="cv-portfolio-hint">Click to open the digital portfolio</span>
+        </div>
+      </div>
+      <p class="cv-role">Full Stack Software Developer</p>
+      <p class="cv-tagline">Web applications · E-commerce · AI automation</p>
+
+      <ul class="cv-contact-list">
+        <li><strong>Phone:</strong> <a href="tel:+573105552214">+57 310 555 2214</a></li>
+        <li><strong>Email:</strong> <a href="mailto:mbordaborda@gmail.com">mbordaborda@gmail.com</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/mbordaborda-ui">github.com/mbordaborda-ui</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/miguel-angel-borda-angarita-1b5813333/">linkedin.com/in/miguel-angel-borda-angarita-1b5813333</a></li>
+      </ul>
+
+      <p class="cv-availability">
+        Open to remote, hybrid or on-site work · Full Stack / Junior opportunities
+      </p>
+    </header>
+
+<section class="cv-section">
+      <h2>Professional profile</h2>
+      <p>
+        Full Stack developer with experience in web applications, e-commerce, administrative
+        systems and process automation. I build end-to-end solutions: requirements, architecture,
+        frontend and backend, data modeling, security and deployment. At Empire International I
+        developed an inventory and document automation system with RLS policies and an AI chatbot.
+        I also build automations and systems that streamline operational processes, with a focus on
+        technical quality, security and user experience.
+      </p>
+    </section>
+
+<section class="cv-section">
+      <h2>Certifications</h2>
+      <ul class="cv-certs">
+        <li><strong>Foundational C# with Microsoft</strong> — Microsoft / freeCodeCamp · Aug 2026</li>
+        <li><strong>Database Development with SQL</strong> — SENA · May 2026 · 40 h</li>
+        <li><strong>SQL Database Management Support</strong> — SENA</li>
+        <li><strong>Application of Basic Microsoft Excel Spreadsheet Tools</strong> — SENA · Aug 2026 · 32 h</li>
+        <li><strong>Intermediate Use of Excel Spreadsheet Tools</strong> — SENA · Aug 2026 · 60 h</li>
+        <li><strong>Basic and Intermediate Excel Management Support</strong> — SENA</li>
+        <li><strong>Traditional Games and Cultural Heritage (Bilingual)</strong> — SENA · May 2026 · 16 h</li>
+      </ul>
+    </section>
+
+<section class="cv-section">
+      <h2>Technical skills</h2>
+      <ul class="cv-skills">
+        <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Tailwind CSS, responsive design, UI/UX and accessibility.</li>
+        <li><strong>Backend:</strong> Node.js, Python, C#, REST APIs, authentication, integrations and process automation.</li>
+        <li><strong>Databases:</strong> PostgreSQL, Supabase, SQL, MySQL, RLS and data modeling.</li>
+        <li><strong>Tools:</strong> Git, GitHub, Netlify, Vercel, Figma, Postman, PWA and Mercado Pago.</li>
+        <li><strong>Automation:</strong> process and systems automation, document workflows, scripts and integrations.</li>
+        <li><strong>Applied AI:</strong> assistant and chatbot integration, prompt engineering and document automation.</li>
+        <li><strong>Methodologies:</strong> Scrum, Kanban, Clean Code, code review, technical documentation and testing.</li>
+        <li><strong>Soft skills:</strong> leadership, assertive communication, teamwork, problem solving and professional responsibility.</li>
+      </ul>
+    </section>
+
+<section class="cv-section">
+      <h2>Key achievements</h2>
+      <ul class="cv-strengths">
+        <li>Inventory, document and process automation system for Empire International.</li>
+        <li>Two complete e-commerce stores deployed with checkout, admin panel and a protected database.</li>
+        <li>Web/mobile game and productivity PWA published and available online.</li>
+      </ul>
+    </section>
+
+<section class="cv-section">
+      <h2>Education</h2>
+
+      <article class="cv-item cv-item--compact">
+        <div class="cv-item__head">
+          <h3>Software Programming Technician</h3>
+          <span>In progress · Ends 07/2027</span>
+        </div>
+        <p class="cv-item__sub">SENA · Colombia</p>
+      </article>
+
+      <article class="cv-item cv-item--compact">
+        <div class="cv-item__head">
+          <h3>Academic High School Diploma</h3>
+          <span>2024</span>
+        </div>
+        <p class="cv-item__sub">I.E.M. Santiago Pérez</p>
+      </article>
+    </section>
+
+<section class="cv-section">
+      <h2>Languages &amp; availability</h2>
+      <p><strong>Languages:</strong> Spanish (native) · English (intermediate).</p>
+      <p><strong>Availability:</strong> remote, hybrid or on-site · Open to Full Stack and Junior roles.</p>
+    </section>
+
+<section class="cv-section">
+      <h2>Strengths</h2>
+      <ul class="cv-strengths">
+        <li>Analytical thinking and technical problem solving.</li>
+        <li>Clear communication with technical and non-technical teams.</li>
+        <li>Autonomy, responsibility and continuous learning.</li>
+        <li>Focus on quality, security and user experience.</li>
+      </ul>
+    </section>
+
+<section class="cv-section cv-section--break">
+      <h2>Experience</h2>
+
+      <article class="cv-item">
+        <div class="cv-item__head">
+          <h3>Software Developer · Systems and Automation</h3>
+          <span>Jul 2026 — Jan 2027</span>
+        </div>
+        <p class="cv-item__sub">Empire International · Chía, Colombia</p>
+        <ul>
+          <li>Developed an internal application for asset and inventory management: employee records, equipment assignment, meeting minutes, clearance certificates, change reports and security emails.</li>
+          <li>Automated document and recovery-code generation, removing manual tasks and centralizing document operations.</li>
+          <li>Implemented authentication, roles and RLS policies on PostgreSQL/Supabase, with a protected database and movement traceability.</li>
+          <li>Designed process and systems automations to reduce manual work and improve internal operations.</li>
+          <li>Integrated an AI chatbot to query assets, policies and internal processes in natural language.</li>
+          <li>Built a responsive interface with customizable themes and dark mode for daily operations.</li>
+        </ul>
+        <p class="cv-item__stack"><strong>Stack:</strong> HTML5 · CSS3 · JavaScript · Supabase · PostgreSQL · RLS · AI · Git</p>
+      </article>
+
+      <article class="cv-item">
+        <div class="cv-item__head">
+          <h3>Full Stack Developer · Personal project</h3>
+          <span>2026</span>
+        </div>
+        <p class="cv-item__sub">Pasion Motors · Automotive e-commerce · pasionmotorscol.netlify.app</p>
+        <ul>
+          <li>Built an online store with an immersive experience, catalog with sizes, real-time stock and Mercado Pago checkout.</li>
+          <li>Developed the admin panel for products, prices, backgrounds and images, plus automated emails and password recovery.</li>
+          <li>Implemented a smart cart with promotions, automatic stock deduction and a protected database.</li>
+        </ul>
+        <p class="cv-item__stack"><strong>Stack:</strong> JavaScript · Supabase · PostgreSQL · Mercado Pago · Netlify</p>
+      </article>
+    </section>
+
+<section class="cv-section">
+      <h2>Additional experience</h2>
+
+      <article class="cv-item cv-item--compact">
+        <div class="cv-item__head">
+          <h3>Sales and Service Advisor</h3>
+          <span>Sep 2021 — Nov 2024</span>
+        </div>
+        <p class="cv-item__sub">GM Seguros · Consultative sales, customer service, cash handling and reporting. Key skills: assertive communication, customer service and teamwork.</p>
+      </article>
+
+      <article class="cv-item cv-item--compact">
+        <div class="cv-item__head">
+          <h3>Customer Service Assistant</h3>
+          <span>Dec 2024 — Apr 2025</span>
+        </div>
+        <p class="cv-item__sub">Jennos Pizza · Orders, cash register and delivery logistics. Key skills: customer service, assertive communication, organization and teamwork.</p>
+      </article>
+
+      <article class="cv-item cv-item--compact">
+        <div class="cv-item__head">
+          <h3>Administrative Support · Basic Health Teams</h3>
+          <span>May 2025 — Dec 2025</span>
+        </div>
+        <p class="cv-item__sub">E.S.E. Hospital Universitario de La Samaritana · Ministry of Health. Patient care, administrative support and coordination of contract staff. Key skills: leadership, assertive communication and teamwork.</p>
+      </article>
+    </section>
+
+<section class="cv-section">
+      <h2>Personal projects</h2>
+
+      <article class="cv-project">
+        <div class="cv-project__head">
+          <h3>Saltitos</h3>
+          <span>Mobile and web game · Android · iOS · Web</span>
+        </div>
+        <p>Runner with dynamic biomes, power-ups and special abilities, coins, skin and vehicle shop, random accessories and visual progression per run.</p>
+        <p class="cv-project__meta"><strong>Stack:</strong> JavaScript · Canvas · PWA · Game design · <a href="https://saltitos.netlify.app">saltitos.netlify.app</a></p>
+      </article>
+
+      <article class="cv-project">
+        <div class="cv-project__head">
+          <h3>Foco 21</h3>
+          <span>Productivity · PWA</span>
+        </div>
+        <p>Focus app that turns an intention into a real time block: activity timers, visible progress, local tracking and PWA installation on desktop and mobile.</p>
+        <p class="cv-project__meta"><strong>Stack:</strong> JavaScript · PWA · localStorage · UI/UX · <a href="https://foco21.netlify.app">foco21.netlify.app</a></p>
+      </article>
+
+      <article class="cv-project">
+        <div class="cv-project__head">
+          <h3>Maison Aven</h3>
+          <span>E-commerce · Beauty</span>
+        </div>
+        <p>Sales page and personal-care online store with catalog, Mercado Pago checkout, admin order panel and customer order tracking on a protected database.</p>
+        <p class="cv-project__meta"><strong>Stack:</strong> JavaScript · Supabase · PostgreSQL · Mercado Pago · <a href="https://maisonaven.netlify.app">maisonaven.netlify.app</a></p>
+      </article>
+
+      <article class="cv-project">
+        <div class="cv-project__head">
+          <h3>El Parche Burguers</h3>
+          <span>E-commerce + community</span>
+        </div>
+        <p>Burger restaurant web store with a real-time product builder, drops and promotions, points and levels, photo reviews and an admin panel. Demo available upon request.</p>
+        <p class="cv-project__meta"><strong>Stack:</strong> JavaScript · Supabase · E-commerce · Gamification</p>
+      </article>
+
+      <article class="cv-project">
+        <div class="cv-project__head">
+          <h3>Orion</h3>
+          <span>AI desktop assistant · Private</span>
+        </div>
+        <p>Jarvis-style assistant to automate daily tasks: voice control, focus presets, full work environments and a HUD interface.</p>
+        <p class="cv-project__meta"><strong>Stack:</strong> AI · Automation · Voice · Desktop</p>
+      </article>
+    </section>
+
+<section class="cv-section">
+      <h2>References</h2>
+      <p>Professional and academic references available upon request.</p>
+    </section>
+
+<footer class="cv-foot">
+      <p class="cv-contact">
+        Portfolio: mbordasolutions.netlify.app &nbsp;·&nbsp; GitHub: github.com/mbordaborda-ui &nbsp;·&nbsp;
+        LinkedIn: linkedin.com/in/miguel-angel-borda-angarita-1b5813333
+      </p>
+    </footer>
+  </article>
+
+
+  <!-- =========================================================
+       NAVBAR
+       ========================================================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a class="nav__brand" href="#inicio" aria-label="Inicio — Miguel Borda">
+        <span class="nav__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 6 3 12l5 6" /><path d="m16 6 5 6-5 6" /><path d="M13.5 4 10.5 20" />
+          </svg>
+        </span>
+        <span class="nav__name">Miguel&nbsp;Borda</span>
+      </a>
+
+      <nav class="nav__menu" id="nav-menu" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#certificaciones">Certificaciones</a></li>
+          <li><a href="#formacion">Formación</a></li>
+        </ul>
+        <a class="btn btn--sm btn--dark nav__cta" href="#contacto">
+          <span>Contacto</span>
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+        </a>
+      </nav>
+
+      <button class="nav__burger" id="nav-burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__progress" id="nav-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- =========================================================
+         01 · HERO
+         ========================================================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__grid container">
+        <p class="kicker reveal" data-reveal="up">
+          <span class="dot" aria-hidden="true"></span> Desarrollador Full Stack · Producto, e-commerce y automatización
+        </p>
+
+        <h1 class="hero__title" id="hero-title">
+          <span class="line"><span class="line__in">Desarrollo de software</span></span>
+          <span class="line"><span class="line__in">enfocado en <em>innovación</em></span></span>
+          <span class="line"><span class="line__in">y automatización de procesos.</span></span>
+        </h1>
+
+        <div class="hero__copy">
+          <p class="hero__lead reveal" data-reveal="up" data-reveal-delay="120">
+            Soy <strong>Miguel Borda</strong>, desarrollador de software Full Stack, enfocado en
+            diseñar y desarrollar soluciones tecnológicas eficientes, seguras y escalables,
+            alineadas con las necesidades y requerimientos de cada proyecto.
+          </p>
+
+          <p class="hero__lead reveal" data-reveal="up" data-reveal-delay="150">
+            Me caracterizo por mi compromiso con la calidad, la resolución de problemas y la mejora
+            continua, combinando habilidades técnicas con liderazgo, trabajo en equipo, comunicación
+            efectiva y responsabilidad profesional.
+          </p>
+
+          <p class="hero__focus reveal" data-reveal="up" data-reveal-delay="160">
+            <span class="hero__focus-k">Enfoque</span>
+            <span class="rotator">
+              <span class="rotator__text" data-words="juegos y apps móviles|e-commerce a medida|paneles administrativos|automatización de procesos|asistentes con IA|APIs y bases de datos"></span><span class="rotator__caret" aria-hidden="true"></span>
+            </span>
+          </p>
+
+          <div class="hero__actions reveal" data-reveal="up" data-reveal-delay="200">
+            <a class="btn btn--dark" href="#proyectos">
+              <span>Ver proyectos</span>
+              <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="Miguel-Borda-CV-ATS.pdf" download="Miguel-Borda-CV-ATS.pdf">
+              <span>Descargar CV</span>
+              <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8m0 0 3-3M8 10 5 7"/><path d="M3 12v1a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="Miguel-Borda-CV-ATS-EN.pdf" download="Miguel-Borda-CV-ATS-EN.pdf" hreflang="en" lang="en">
+              <span>Descargar CV (EN)</span>
+              <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8m0 0 3-3M8 10 5 7"/><path d="M3 12v1a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1"/></svg>
+            </a>
+
+            <div class="hero__socials" aria-label="Perfiles profesionales">
+              <a class="icon-link" href="https://github.com/mbordaborda-ui" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.36 1.11 2.93.85.09-.66.35-1.11.63-1.36-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+              </a>
+              <a class="icon-link" href="https://www.linkedin.com/in/miguel-angel-borda-angarita-1b5813333/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.71h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.6c0-1.34-.02-3.06-1.9-3.06-1.9 0-2.2 1.45-2.2 2.96V21h-4V9Z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Elemento gráfico tecnológico -->
+        <div class="hero__visual reveal" data-reveal="fade" data-reveal-delay="260" aria-hidden="true">
+          <div class="visual" data-tilt>
+            <div class="visual__glow"></div>
+
+            <div class="visual__card">
+              <div class="visual__bar">
+                <span class="visual__dots"><i></i><i></i><i></i></span>
+                <span class="visual__file">deploy.ts</span>
+                <span class="visual__lux">⌘K</span>
+              </div>
+              <pre class="visual__code"><span class="c-kw">const</span> dev = {
+  <span class="c-p">name</span>: <span class="c-s">"Miguel Borda"</span>,
+  <span class="c-p">role</span>: <span class="c-s">"Desarrollador Full Stack"</span>,
+  <span class="c-p">stack</span>: [<span class="c-s">"web"</span>, <span class="c-s">"apis"</span>, <span class="c-s">"datos"</span>],
+  <span class="c-p">focus</span>: <span class="c-s">"automatización de procesos"</span>
+};
+<span class="c-kw">export default</span> dev;</pre>
+            </div>
+
+            <div class="chip chip--a"><span class="chip__dot"></span>API REST</div>
+            <div class="chip chip--b">Dashboard</div>
+            <div class="chip chip--c">Automatización</div>
+
+            <div class="visual__badge">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <div><strong>Disponible para empresas</strong><span>Remoto · Híbrido</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cinta de tecnologías -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>JavaScript</span><i>✦</i><span>TypeScript</span><i>✦</i><span>React</span><i>✦</i><span>Node.js</span><i>✦</i><span>Supabase</span><i>✦</i><span>Mercado Pago</span><i>✦</i><span>Juegos</span><i>✦</i><span>E-commerce</span><i>✦</i><span>IA</span><i>✦</i><span>Android · iOS</span><i>✦</i>
+          <span>JavaScript</span><i>✦</i><span>TypeScript</span><i>✦</i><span>React</span><i>✦</i><span>Node.js</span><i>✦</i><span>Supabase</span><i>✦</i><span>Mercado Pago</span><i>✦</i><span>Juegos</span><i>✦</i><span>E-commerce</span><i>✦</i><span>IA</span><i>✦</i><span>Android · iOS</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         02 · SOBRE MÍ
+         ========================================================= -->
+    <section class="section section--about" id="sobre-mi" aria-labelledby="sobre-title">
+      <span class="section__ghost" aria-hidden="true">PERFIL</span>
+      <div class="container about">
+        <div class="about__aside">
+          <p class="index-label reveal" data-reveal="up"><span>02</span> — Sobre mí</p>
+          <h2 class="section__title reveal" data-reveal="up" data-reveal-delay="60" id="sobre-title">
+            Perfil<br />profesional
+          </h2>
+          <div class="about__meta reveal" data-reveal="up" data-reveal-delay="120">
+            <div><span class="meta-k">Buscando</span><span class="meta-v">Equipos y empresas de tecnología</span></div>
+            <div><span class="meta-k">Enfoque</span><span class="meta-v">Producto · Full Stack · Datos</span></div>
+            <div><span class="meta-k">Modalidad</span><span class="meta-v">Remoto · Híbrido</span></div>
+            <div><span class="meta-k">Idiomas</span><span class="meta-v">Español · Inglés</span></div>
+          </div>
+
+          <!-- Objeto 3D de la sección: cubo de código -->
+          <div class="scene3d scene3d--about" data-scene="cube" data-tone="lime" aria-hidden="true">
+            <span class="scene3d__glow"></span>
+            <canvas></canvas>
+          </div>
+        </div>
+
+        <div class="about__body">
+          <p class="lede reveal" data-reveal="up">
+            Desarrollo soluciones de software que transforman ideas y necesidades en productos
+            digitales funcionales. Mi experiencia abarca la construcción de aplicaciones,
+            plataformas de comercio electrónico, sistemas administrativos y soluciones basadas en
+            inteligencia artificial, integrando diseño, arquitectura y desarrollo.
+          </p>
+
+          <p class="reveal" data-reveal="up" data-reveal-delay="80">
+            He trabajado en proyectos que incluyen aplicaciones interactivas, plataformas
+            e-commerce con pasarelas de pago, gestión de inventarios, paneles administrativos,
+            políticas de seguridad RLS y asistentes inteligentes. Mi enfoque está orientado a la
+            eficiencia, la seguridad, la calidad técnica y la creación de experiencias intuitivas,
+            garantizando soluciones alineadas con los requerimientos de cada proyecto.
+          </p>
+
+          <div class="strengths">
+            <article class="strength reveal" data-reveal="up" data-reveal-delay="0">
+              <span class="strength__num">01</span>
+              <h3>Automatización de procesos</h3>
+              <p>Detecto tareas repetitivas y las convierto en flujos automáticos, reduciendo errores y tiempos muertos.</p>
+            </article>
+            <article class="strength reveal" data-reveal="up" data-reveal-delay="80">
+              <span class="strength__num">02</span>
+              <h3>Solución de problemas</h3>
+              <p>Analizo cada proceso, entiendo su lógica y diseño la solución técnica que mejor lo resuelve.</p>
+            </article>
+            <article class="strength reveal" data-reveal="up" data-reveal-delay="160">
+              <span class="strength__num">03</span>
+              <h3>Full Stack</h3>
+              <p>Cubro frontend, backend y datos: construyo la solución completa, de la interfaz a la base de datos.</p>
+            </article>
+            <article class="strength reveal" data-reveal="up" data-reveal-delay="240">
+              <span class="strength__num">04</span>
+              <h3>Comunicación clara</h3>
+              <p>Documento, explico y colaboro. El mejor código es el que el equipo entiende y puede mantener.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         03 · EXPERIENCIA
+         ========================================================= -->
+    <section class="section section--line section--exp" id="experiencia" aria-labelledby="exp-title">
+      <span class="section__ghost" aria-hidden="true">TRAYECTORIA</span>
+      <div class="container">
+        <header class="section__head section__head--object">
+          <p class="index-label reveal" data-reveal="up"><span>03</span> — Trayectoria</p>
+          <h2 class="section__title reveal" data-reveal="up" data-reveal-delay="60" id="exp-title">Experiencia<br />profesional</h2>
+          <p class="section__intro reveal" data-reveal="up" data-reveal-delay="120">
+            Experiencia construyendo productos reales: sistemas internos, e-commerce y
+            aplicaciones con IA, desde el requerimiento hasta el despliegue.
+          </p>
+
+          <!-- Objeto 3D de la sección: capas de un sistema -->
+          <div class="scene3d scene3d--exp" data-scene="stack" data-tone="ink" aria-hidden="true">
+            <span class="scene3d__glow"></span>
+            <canvas></canvas>
+          </div>
+        </header>
+
+        <ol class="timeline">
+          <!-- EDIT: duplica este bloque <li> por cada experiencia -->
+          <li class="tl reveal" data-reveal="up">
+            <div class="tl__aside">
+              <span class="tl__date">07 Jul 2026 — 07 Ene 2027</span>
+              <span class="tl__type">Prácticas técnicas</span>
+            </div>
+            <div class="tl__content">
+              <h3 class="tl__role">Desarrollo de Solución Digital</h3>
+              <p class="tl__company">Empire International · Chía · Presencial</p>
+              <p class="tl__desc">
+                Diseñé y desarrollé <strong>Empire Inventory</strong>, la aplicación interna para
+                administrar activos y automatizar la operación documental de la empresa: actas,
+                paz y salvo, correos de seguridad y consultas asistidas por IA.
+              </p>
+              <ul class="tl__list">
+                <li>Inventario, asignación de activos y registro de colaboradores.</li>
+                <li>Generación automática de actas, paz y salvo, correos de seguridad y códigos de recuperación.</li>
+                <li>Chatbot con IA para consultar activos disponibles e información de la empresa.</li>
+                <li>Políticas RLS estrictas, base de datos protegida, temas personalizables y modo oscuro.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Solución digital</span>
+                <span class="tag">Gestión de activos</span>
+                <span class="tag">IA</span>
+                <span class="tag">RLS</span>
+              </div>
+            </div>
+          </li>
+
+          <!-- EDIT: proyecto personal — Pasion Motors -->
+          <li class="tl reveal" data-reveal="up">
+            <div class="tl__aside">
+              <span class="tl__type">Proyecto personal · E-commerce</span>
+            </div>
+            <div class="tl__content">
+              <h3 class="tl__role">Pasion Motors</h3>
+              <p class="tl__company">
+                <a class="tl__link" href="https://pasionmotorscol.netlify.app" target="_blank" rel="noopener">pasionmotorscol.netlify.app</a>
+                · Remoto
+              </p>
+              <p class="tl__desc">
+                Tienda virtual de automoción con una experiencia inmersiva: fondos y objetos que
+                reaccionan al scroll, catálogo con tallas, stock en tiempo real y checkout con
+                Mercado Pago. Todo el contenido se administra desde un panel propio.
+              </p>
+              <ul class="tl__list">
+                <li>Checkout con Mercado Pago, control de stock y descuento automático al comprar.</li>
+                <li>Carrito inteligente con promociones como envío gratis y selección de obsequios de empaque.</li>
+                <li>Panel administrativo para modificar productos, fondos e imágenes de la tienda.</li>
+                <li>Correos automatizados y recuperación de contraseña mediante código.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">E-commerce</span>
+                <span class="tag">Mercado Pago</span>
+                <span class="tag">Panel admin</span>
+                <span class="tag">Automoción</span>
+              </div>
+            </div>
+          </li>
+
+          <!-- EDIT: proyecto personal — El Parche Burguers -->
+          <li class="tl reveal" data-reveal="up">
+            <div class="tl__aside">
+              <span class="tl__date">2026</span>
+              <span class="tl__type">Proyecto personal · E-commerce</span>
+            </div>
+            <div class="tl__content">
+              <h3 class="tl__role">El Parche Burguers</h3>
+              <p class="tl__company">Tienda web + comunidad · Remoto</p>
+              <p class="tl__desc">
+                Tienda web para hamburguesería donde el cliente arma su hamburguesa en tiempo real,
+                participa en drops y gana recompensas mientras comparte reseñas con la comunidad.
+              </p>
+              <ul class="tl__list">
+                <li>Constructor de hamburguesas con precio y vista en tiempo real.</li>
+                <li>Drops, promociones personalizables y premios por puntos y niveles.</li>
+                <li>Comunidad con reseñas, fotos, likes y calificación por estrellas.</li>
+                <li>Mascota interactiva, login, registro y panel administrativo.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">E-commerce</span>
+                <span class="tag">Comunidad</span>
+                <span class="tag">Gamificación</span>
+                <span class="tag">Panel admin</span>
+              </div>
+            </div>
+          </li>
+
+          <!-- EDIT: proyecto personal — Orion -->
+          <li class="tl reveal" data-reveal="up">
+            <div class="tl__aside">
+              <span class="tl__date">2026</span>
+              <span class="tl__type">Proyecto personal · IA</span>
+            </div>
+            <div class="tl__content">
+              <h3 class="tl__role">Orion</h3>
+              <p class="tl__company">Asistente de escritorio con IA · Proyecto privado</p>
+              <p class="tl__desc">
+                Sistema instalado en PC, estilo Jarvis, creado para automatizar tareas cotidianas y
+                reducir la fricción entre la intención y la acción: voz, presets de enfoque y
+                entornos completos de trabajo.
+              </p>
+              <ul class="tl__list">
+                <li>Control por voz y comandos para operar el computador.</li>
+                <li>Presets de distintos enfoques de trabajo y apertura de entornos completos.</li>
+                <li>Automatización de tareas diarias con una interfaz tipo HUD.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">IA</span>
+                <span class="tag">Voz</span>
+                <span class="tag">Desktop</span>
+                <span class="tag">Automatización</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         04 · PROYECTOS
+         ========================================================= -->
+        <section class="section section--lime section--panel" id="proyectos" aria-labelledby="proj-title">
+      <span class="section__ghost" aria-hidden="true">PROYECTOS</span>
+      <div class="container">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="index-label reveal" data-reveal="up"><span>04</span> — Portafolio</p>
+            <h2 class="section__title reveal" data-reveal="up" data-reveal-delay="60" id="proj-title">Proyectos<br />destacados</h2>
+          </div>
+          <div class="section__head-side">
+            <p class="section__intro reveal" data-reveal="up" data-reveal-delay="120">
+              Productos reales, no maquetas: un juego móvil con biomas dinámicos, dos e-commerce
+              completos con pagos y panel administrativo, un sistema privado de inventario y un
+              asistente de escritorio con IA.
+            </p>
+            <!-- Objeto 3D de la sección: gema de producto -->
+            <div class="scene3d scene3d--proj" data-scene="gem" data-tone="ink" aria-hidden="true">
+              <span class="scene3d__glow"></span>
+              <canvas></canvas>
+            </div>
+          </div>
+        </header>
+
+        <div class="projects">
+
+          <!-- =====================================================
+               PROYECTO DESTACADO · PASION MOTORS
+               ===================================================== -->
+          <article class="project project--featured reveal" data-reveal="up" data-project="pasion">
+            <a class="project__media" href="https://pasionmotorscol.netlify.app" target="_blank" rel="noopener" aria-label="Visitar Pasion Motors">
+              <img class="project__bg" src="assets/img/project-pasion-motors.jpg" alt="" aria-hidden="true" loading="lazy" />
+              <img class="project__img" src="assets/img/project-pasion-motors.jpg" alt="Pasion Motors: tienda virtual de automoción con experiencia inmersiva" loading="lazy" width="1200" height="800" />
+              <span class="project__badges">
+                <span class="project__badge project__badge--star">Destacado</span>
+                <span class="project__badge">E-commerce</span>
+              </span>
+              <span class="project__icon3d" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-3l2-5h12l2 5v3M4 13h16"/><circle cx="7.5" cy="16.5" r="1.6"/><circle cx="16.5" cy="16.5" r="1.6"/></svg>
+              </span>
+              <span class="project__view">Visitar tienda
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+              </span>
+            </a>
+            <div class="project__body">
+              <div class="project__top">
+                <h3 class="project__name">Pasion Motors</h3>
+                <span class="project__cat">E-commerce · Automoción</span>
+              </div>
+              <p class="project__desc">
+                <strong>THE GARAGE</strong>: una tienda virtual que se siente como entrar a un
+                garaje. Fondos y objetos dinámicos al hacer scroll, catálogo con tallas, stock en
+                tiempo real y checkout con Mercado Pago. Todo el contenido —incluidas imágenes y
+                fondos— se administra desde un panel propio.
+              </p>
+              <ul class="project__features">
+                <li>Checkout con Mercado Pago, control de stock y descuento automático al comprar.</li>
+                <li>Carrito inteligente con promociones (envío gratis) y selección de obsequios de empaque.</li>
+                <li>Panel administrativo para modificar productos, precios, fondos e imágenes de la tienda.</li>
+                <li>Correos automatizados y recuperación de contraseña mediante código.</li>
+                <li>Base de datos protegida y experiencia visual con objetos que reaccionan al scroll.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">E-commerce</span>
+                <span class="tag">Mercado Pago</span>
+                <span class="tag">Panel admin</span>
+                <span class="tag">Stock</span>
+                <span class="tag">Automoción</span>
+              </div>
+              <div class="project__links">
+                <a class="link-arrow" href="https://pasionmotorscol.netlify.app" target="_blank" rel="noopener">Visitar tienda
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+                </a>
+                <span class="project__note">Proyecto destacado</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- =====================================================
+               PROYECTO DESTACADO · EL PARCHE BURGUERS
+               ===================================================== -->
+          <article class="project project--featured reveal" data-reveal="up" data-project="parche">
+            <a class="project__media" href="#" data-link-soon="La demo de El Parche Burguers está disponible al agendar una llamada" aria-label="Ver El Parche Burguers">
+              <img class="project__bg" src="assets/img/project-parche-burguers.svg" alt="" aria-hidden="true" loading="lazy" />
+              <img class="project__img" src="assets/img/project-parche-burguers.svg" alt="El Parche Burguers: constructor de hamburguesas y comunidad con recompensas" loading="lazy" width="1200" height="800" />
+              <span class="project__badges">
+                <span class="project__badge project__badge--star">Destacado</span>
+                <span class="project__badge">E-commerce + comunidad</span>
+              </span>
+              <span class="project__icon3d" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9a8 8 0 0 1 16 0Z"/><path d="M3 12h18M4 15h16M5 18h14"/></svg>
+              </span>
+              <span class="project__view">Ver proyecto
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+              </span>
+            </a>
+            <div class="project__body">
+              <div class="project__top">
+                <h3 class="project__name">El Parche Burguers</h3>
+                <span class="project__cat">E-commerce · Restaurante</span>
+              </div>
+              <p class="project__desc">
+                Una tienda web para hamburguesería donde el cliente <strong>arma su hamburguesa en
+                tiempo real</strong> y ve cada ingrediente sumarse al precio final. Drops y
+                promociones configurables, un sistema de puntos y niveles con premios, y una
+                comunidad que reseña con fotos, estrellas y likes.
+              </p>
+              <ul class="project__features">
+                <li>Constructor de hamburguesas con precio y vista en tiempo real de cada ingrediente.</li>
+                <li>Drops, promociones personalizables y premios gratis según puntos y niveles.</li>
+                <li>Comunidad con reseñas, fotos, likes y calificación por estrellas de cada producto.</li>
+                <li>Mascota interactiva: “La Burger del Parche” cambia de personalidad al hacer clic.</li>
+                <li>Panel administrativo, inicio de sesión y registro de usuarios.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">E-commerce</span>
+                <span class="tag">Comunidad</span>
+                <span class="tag">Gamificación</span>
+                <span class="tag">Panel admin</span>
+                <span class="tag">Constructor</span>
+              </div>
+              <div class="project__links">
+                <a class="link-arrow" href="#" data-link-soon="La demo de El Parche Burguers está disponible al agendar una llamada">Solicitar demo
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+                </a>
+                <span class="project__note">Proyecto destacado</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- =====================================================
+               SALTITOS
+               ===================================================== -->
+          <article class="project reveal" data-reveal="up" data-project="saltitos">
+            <a class="project__media" href="https://saltitos.netlify.app" target="_blank" rel="noopener" aria-label="Jugar Saltitos">
+              <img src="assets/img/project-saltitos.jpg" alt="Saltitos: juego móvil con poderes, monedas y biomas dinámicos" loading="lazy" width="1200" height="800" />
+              <span class="project__badges">
+                <span class="project__badge">Juego móvil</span>
+                <span class="project__badge">Android · iOS · Web</span>
+              </span>
+              <span class="project__icon3d" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8h10a5 5 0 0 1 4.9 6l-.7 3a2.2 2.2 0 0 1-3.8 1L15 16H9l-2.4 2a2.2 2.2 0 0 1-3.8-1l-.7-3A5 5 0 0 1 7 8Z"/><path d="M7.5 11v3M6 12.5h3"/><circle cx="16" cy="12" r=".9"/><circle cx="18.2" cy="14" r=".9"/></svg>
+              </span>
+              <span class="project__view">Jugar
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+              </span>
+            </a>
+            <div class="project__body">
+              <div class="project__top">
+                <h3 class="project__name">Saltitos</h3>
+                <span class="project__cat">Juego · Mobile</span>
+              </div>
+              <p class="project__desc">
+                Runner diseñado para móvil y web donde cada partida cambia: poderes, monedas,
+                tienda de skins y vehículos, accesorios aleatorios al iniciar y biomas que
+                evolucionan según tu puntuación.
+              </p>
+              <ul class="project__features">
+                <li>Sistema de poderes, habilidades especiales y monedas.</li>
+                <li>Tienda de skins, vehículos y accesorios aleatorios al iniciar partida.</li>
+                <li>Biomas dinámicos que cambian según la puntuación obtenida.</li>
+                <li>Puntaje, récords y progresión visual de cada partida.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Juego</span>
+                <span class="tag">Android</span>
+                <span class="tag">iOS</span>
+                <span class="tag">Game design</span>
+              </div>
+              <div class="project__links">
+                <a class="link-arrow" href="https://saltitos.netlify.app" target="_blank" rel="noopener">Jugar ahora
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- =====================================================
+               FOCO 21
+               ===================================================== -->
+          <article class="project reveal" data-reveal="up" data-reveal-delay="80" data-project="foco21">
+            <a class="project__media" href="https://foco21.netlify.app" target="_blank" rel="noopener" aria-label="Abrir Foco 21">
+              <img src="assets/img/project-foco21.jpg" alt="Foco 21: aplicación de enfoque con temporizadores por actividad" loading="lazy" width="1200" height="800" />
+              <span class="project__badges">
+                <span class="project__badge">Productividad</span>
+                <span class="project__badge">PWA</span>
+              </span>
+              <span class="project__icon3d" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7"/><path d="M12 10v3l2 2M9 3h6"/></svg>
+              </span>
+              <span class="project__view">Abrir app
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+              </span>
+            </a>
+            <div class="project__body">
+              <div class="project__top">
+                <h3 class="project__name">Foco 21</h3>
+                <span class="project__cat">Productividad · PWA</span>
+              </div>
+              <p class="project__desc">
+                App de enfoque que convierte una intención en un bloque de tiempo real. Defines la
+                actividad, eliges la duración y Foco 21 te acompaña con temporizadores, progreso y
+                una interfaz sin distracciones.
+              </p>
+              <ul class="project__features">
+                <li>Temporizadores enfocados a una actividad específica.</li>
+                <li>Sesiones con progreso visible y seguimiento local.</li>
+                <li>Instalable como aplicación (PWA) en escritorio y móvil.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Productividad</span>
+                <span class="tag">PWA</span>
+                <span class="tag">UI/UX</span>
+              </div>
+              <div class="project__links">
+                <a class="link-arrow" href="https://foco21.netlify.app" target="_blank" rel="noopener">Abrir app
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- =====================================================
+               EMPIRE INVENTORY · PRIVADO
+               ===================================================== -->
+          <article class="project reveal" data-reveal="up" data-reveal-delay="160" data-project="empire">
+            <div class="project__media">
+              <img src="assets/img/project-empire-inventory.jpg" alt="Empire Inventory: panel privado de administración de activos" loading="lazy" width="1200" height="800" />
+              <span class="project__badges">
+                <span class="project__badge project__badge--lock">
+                  <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                  Privado
+                </span>
+                <span class="project__badge">Sistema interno</span>
+              </span>
+              <span class="project__icon3d" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
+              </span>
+            </div>
+            <div class="project__body">
+              <div class="project__top">
+                <h3 class="project__name">Empire Inventory</h3>
+                <span class="project__cat">Gestión · Privado</span>
+              </div>
+              <p class="project__desc">
+                Aplicación empresarial para administrar inventario y activos durante la operación:
+                asignaciones, actas, paz y salvo, reportes de cambio y correos de seguridad, con
+                políticas RLS estrictas y un chatbot de IA para consultar activos y políticas.
+              </p>
+              <ul class="project__features">
+                <li>Inventario, asignación de activos y registro de colaboradores.</li>
+                <li>Actas, paz y salvo, correos de seguridad y códigos de recuperación.</li>
+                <li>Chatbot con IA para consultar activos e información de la empresa.</li>
+                <li>Seguridad de base de datos, políticas RLS, temas y modo oscuro.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Gestión</span>
+                <span class="tag">IA</span>
+                <span class="tag">RLS</span>
+                <span class="tag">App interna</span>
+              </div>
+              <div class="project__links">
+                <a class="link-arrow" href="#contacto">Solicitar demo
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+                </a>
+                <span class="project__note">Código confidencial</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- =====================================================
+               MAISON AVEN
+               ===================================================== -->
+          <article class="project reveal" data-reveal="up" data-reveal-delay="240" data-project="maison">
+            <a class="project__media" href="https://maisonaven.netlify.app" target="_blank" rel="noopener" aria-label="Visitar Maison Aven">
+              <img src="assets/img/project-maison-aven.jpg" alt="Maison Aven: página de ventas y tienda de cuidado personal" loading="lazy" width="1200" height="800" />
+              <span class="project__badges">
+                <span class="project__badge">E-commerce</span>
+                <span class="project__badge">Belleza</span>
+              </span>
+              <span class="project__icon3d" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v3l-2 3v11h8V9l-2-3V3"/><path d="M8 12h8"/></svg>
+              </span>
+              <span class="project__view">Visitar tienda
+                <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+              </span>
+            </a>
+            <div class="project__body">
+              <div class="project__top">
+                <h3 class="project__name">Maison Aven</h3>
+                <span class="project__cat">E-commerce · Belleza</span>
+              </div>
+              <p class="project__desc">
+                Página de ventas y tienda online de cuidado personal, con panel administrativo para
+                seguimiento de pedidos, checkout con Mercado Pago y seguimiento de orden para el
+                cliente. La información se administra sobre una base de datos protegida.
+              </p>
+              <ul class="project__features">
+                <li>Página de ventas, catálogo y recolección de datos para pedidos.</li>
+                <li>Panel administrativo con seguimiento de pedidos.</li>
+                <li>Vinculación con Mercado Pago y seguimiento de orden para el cliente.</li>
+                <li>Base de datos completamente protegida.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">E-commerce</span>
+                <span class="tag">Mercado Pago</span>
+                <span class="tag">Panel admin</span>
+                <span class="tag">Belleza</span>
+              </div>
+              <div class="project__links">
+                <a class="link-arrow" href="https://maisonaven.netlify.app" target="_blank" rel="noopener">Visitar tienda
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- =====================================================
+               ORION · PRIVADO
+               ===================================================== -->
+          <article class="project reveal" data-reveal="up" data-reveal-delay="320" data-project="orion">
+            <div class="project__media">
+              <img src="assets/img/project-orion.svg" alt="Orion: asistente personal de escritorio con IA y control por voz" loading="lazy" width="1200" height="800" />
+              <span class="project__badges">
+                <span class="project__badge project__badge--lock">
+                  <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                  Privado
+                </span>
+                <span class="project__badge">IA de escritorio</span>
+              </span>
+              <span class="project__icon3d" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(-20 12 12)"/><circle cx="19" cy="8" r="1"/></svg>
+              </span>
+            </div>
+            <div class="project__body">
+              <div class="project__top">
+                <h3 class="project__name">Orion</h3>
+                <span class="project__cat">IA · Desktop · Privado</span>
+              </div>
+              <p class="project__desc">
+                Sistema instalado en PC, estilo Jarvis, creado para automatizar tareas cotidianas:
+                abre entornos completos de trabajo, ejecuta presets de enfoque y responde por voz
+                para controlar el computador.
+              </p>
+              <ul class="project__features">
+                <li>Funciones de voz y control del PC.</li>
+                <li>Presets de distintos enfoques de trabajo.</li>
+                <li>Apertura de entornos completos para mayor concentración.</li>
+                <li>Interfaz tipo HUD y automatización de tareas diarias.</li>
+              </ul>
+              <div class="tags">
+                <span class="tag">IA</span>
+                <span class="tag">Voz</span>
+                <span class="tag">Desktop</span>
+                <span class="tag">Automatización</span>
+              </div>
+              <div class="project__links">
+                <a class="link-arrow" href="#contacto">Solicitar demo
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+                </a>
+                <span class="project__note">Código confidencial</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- =====================================================
+               CIERRE · SIGUIENTE PROYECTO
+               ===================================================== -->
+          <article class="project project--cta reveal" data-reveal="up" data-reveal-delay="400">
+            <div class="project__body">
+              <span class="project__cat">Siguiente</span>
+              <h3 class="project__name">¿Tu producto es<br />el siguiente?</h3>
+              <p class="project__desc">
+                Tengo espacio para un nuevo reto: producto, e-commerce, plataforma interna o una
+                idea que todavía no existe. Hablemos.
+              </p>
+              <a class="btn btn--dark" href="#contacto">
+                <span>Hablemos</span>
+                <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Cinta con los nombres de los proyectos -->
+        <div class="project-marquee" aria-hidden="true">
+          <div class="project-marquee__track">
+            <span>Saltitos</span><i>✦</i><span>Foco 21</span><i>✦</i><span>Pasion Motors</span><i>✦</i><span>Maison Aven</span><i>✦</i><span>Empire Inventory</span><i>✦</i><span>El Parche Burguers</span><i>✦</i><span>Orion</span><i>✦</i>
+            <span>Saltitos</span><i>✦</i><span>Foco 21</span><i>✦</i><span>Pasion Motors</span><i>✦</i><span>Maison Aven</span><i>✦</i><span>Empire Inventory</span><i>✦</i><span>El Parche Burguers</span><i>✦</i><span>Orion</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         05 · HABILIDADES
+         ========================================================= -->
+    <section class="section section--dark section--skills section--panel" id="habilidades" aria-labelledby="skills-title">
+      <span class="section__ghost" aria-hidden="true">STACK</span>
+      <div class="container">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="index-label reveal" data-reveal="up"><span>05</span> — Stack</p>
+            <h2 class="section__title reveal" data-reveal="up" data-reveal-delay="60" id="skills-title">Habilidades<br />técnicas</h2>
+          </div>
+          <div class="section__head-side">
+            <p class="section__intro reveal" data-reveal="up" data-reveal-delay="120">
+              Tecnologías con las que construyo los proyectos de arriba: frontend, backend, datos,
+              seguridad y herramientas. Sin porcentajes inventados.
+            </p>
+            <!-- Objeto 3D de la sección: anillo de enfoque -->
+            <div class="scene3d scene3d--skills" data-scene="torus" data-tone="lime" aria-hidden="true">
+              <span class="scene3d__glow"></span>
+              <canvas></canvas>
+            </div>
+          </div>
+        </header>
+
+        <div class="skills">
+          <!-- EDIT: ajusta las etiquetas de cada categoría -->
+          <article class="skill-col reveal" data-reveal="up">
+            <div class="skill-col__head">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 22h8M12 18v4"/></svg>
+              <h3>Frontend</h3>
+            </div>
+            <ul class="tags tags--grid">
+              <li class="tag">HTML5</li><li class="tag">CSS3</li><li class="tag">JavaScript</li>
+              <li class="tag">TypeScript</li><li class="tag">React</li><li class="tag">Tailwind CSS</li>
+              <li class="tag">Responsive</li><li class="tag">UI / UX</li>
+            </ul>
+          </article>
+
+          <article class="skill-col reveal" data-reveal="up" data-reveal-delay="80">
+            <div class="skill-col__head">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg>
+              <h3>Backend</h3>
+            </div>
+            <ul class="tags tags--grid">
+              <li class="tag">Node.js</li><li class="tag">Python</li><li class="tag">C#</li>
+              <li class="tag">APIs REST</li><li class="tag">Autenticación</li><li class="tag">Integraciones</li>
+            </ul>
+          </article>
+
+          <article class="skill-col reveal" data-reveal="up" data-reveal-delay="160">
+            <div class="skill-col__head">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
+              <h3>Bases de datos</h3>
+            </div>
+            <ul class="tags tags--grid">
+              <li class="tag">PostgreSQL</li><li class="tag">Supabase</li><li class="tag">SQL</li>
+              <li class="tag">RLS</li><li class="tag">MySQL</li><li class="tag">Modelado de datos</li>
+            </ul>
+          </article>
+
+          <article class="skill-col reveal" data-reveal="up" data-reveal-delay="240">
+            <div class="skill-col__head">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 1-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 1 5.4-5.4l-2.6 2.6-1.4-1.4 2.6-2.6Z"/></svg>
+              <h3>Herramientas</h3>
+            </div>
+            <ul class="tags tags--grid">
+              <li class="tag">Git</li><li class="tag">GitHub</li><li class="tag">Netlify</li>
+              <li class="tag">Vercel</li><li class="tag">Figma</li><li class="tag">Postman</li>
+            </ul>
+          </article>
+
+          <article class="skill-col reveal" data-reveal="up" data-reveal-delay="320">
+            <div class="skill-col__head">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.8 2.8M14.9 14.9l2.8 2.8M17.7 6.3l-2.8 2.8M9.1 14.9l-2.8 2.8"/></svg>
+              <h3>Metodologías</h3>
+            </div>
+            <ul class="tags tags--grid">
+              <li class="tag">Scrum</li><li class="tag">Kanban</li><li class="tag">Clean Code</li>
+              <li class="tag">Code Review</li><li class="tag">Documentación</li><li class="tag">Testing</li>
+            </ul>
+          </article>
+
+          <article class="skill-col reveal" data-reveal="up" data-reveal-delay="400">
+            <div class="skill-col__head">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>
+              <h3>Análisis y procesos</h3>
+            </div>
+            <ul class="tags tags--grid">
+              <li class="tag">Análisis lógico de problemas</li><li class="tag">Documentación técnica</li>
+              <li class="tag">Definición de requerimientos</li><li class="tag">Lógica de programación</li>
+              <li class="tag">Modelado de procesos</li><li class="tag">Automatización documental</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         06 · CERTIFICACIONES
+         ========================================================= -->
+    <section class="section section--line" id="certificaciones" aria-labelledby="cert-title">
+      <span class="section__ghost" aria-hidden="true">CREDENCIALES</span>
+      <div class="container">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="index-label reveal" data-reveal="up"><span>06</span> — Credenciales</p>
+            <h2 class="section__title reveal" data-reveal="up" data-reveal-delay="60" id="cert-title">Certificaciones</h2>
+          </div>
+          <p class="section__intro reveal" data-reveal="up" data-reveal-delay="120">
+            Formación complementaria en desarrollo, bases de datos y herramientas de análisis.
+            Cada credencial se puede verificar en su enlace original.
+          </p>
+        </header>
+
+        <div class="certs">
+          <!-- EDIT: duplica esta tarjeta por cada certificación -->
+          <article class="cert reveal" data-reveal="up">
+            <div class="cert__top">
+              <span class="cert__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.5-1.5 7 5-3 5 3-1.5-7"/></svg>
+              </span>
+            </div>
+            <h3 class="cert__name">Foundational C# with Microsoft</h3>
+            <p class="cert__org">Microsoft</p>
+            <a class="link-arrow" href="https://drive.google.com/file/d/1QD8r6jx8g7EDBTN2P7uPASHDcCWfq25l/view?usp=drive_link" target="_blank" rel="noopener">Ver credencial
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+            </a>
+          </article>
+
+          <article class="cert reveal" data-reveal="up" data-reveal-delay="80">
+            <div class="cert__top">
+              <span class="cert__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.5-1.5 7 5-3 5 3-1.5-7"/></svg>
+              </span>
+            </div>
+            <h3 class="cert__name">Desarrollo de Bases de Datos con SQL</h3>
+            <p class="cert__org">[Institución emisora]</p>
+            <a class="link-arrow" href="https://drive.google.com/file/d/1ZRcURgjuyOszuN5j5j33i-tzKoqC7VGC/view?usp=drive_link" target="_blank" rel="noopener">Ver credencial
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+            </a>
+          </article>
+
+          <article class="cert reveal" data-reveal="up" data-reveal-delay="160">
+            <div class="cert__top">
+              <span class="cert__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.5-1.5 7 5-3 5 3-1.5-7"/></svg>
+              </span>
+            </div>
+            <h3 class="cert__name">Aplicación de Herramientas Básicas de la Hoja de Cálculo Microsoft Excel</h3>
+            <p class="cert__org">[Institución emisora]</p>
+            <a class="link-arrow" href="https://drive.google.com/file/d/1RNcdj-cnVVSaJJRpaDszckwCVmNKcQ_w/view?usp=drive_link" target="_blank" rel="noopener">Ver credencial
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+            </a>
+          </article>
+
+          <article class="cert reveal" data-reveal="up" data-reveal-delay="240">
+            <div class="cert__top">
+              <span class="cert__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.5-1.5 7 5-3 5 3-1.5-7"/></svg>
+              </span>
+            </div>
+            <h3 class="cert__name">Manejo Intermedio de la Herramienta de Hojas de Cálculo Excel</h3>
+            <p class="cert__org">[Institución emisora]</p>
+            <a class="link-arrow" href="https://drive.google.com/file/d/18Yvpcf8_Xt1NN7IqmFRB4BYHNUL0JGmO/view?usp=drive_link" target="_blank" rel="noopener">Ver credencial
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+            </a>
+          </article>
+
+          <article class="cert reveal" data-reveal="up" data-reveal-delay="320">
+            <div class="cert__top">
+              <span class="cert__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.5-1.5 7 5-3 5 3-1.5-7"/></svg>
+              </span>
+            </div>
+            <h3 class="cert__name">Traditional Games and Cultural Heritage (Bilingual)</h3>
+            <p class="cert__org">[Institución emisora]</p>
+            <a class="link-arrow" href="https://drive.google.com/file/d/1-WjbFXz5xt9ws2o8x38oeagoYz_x6tMK/view?usp=drive_link" target="_blank" rel="noopener">Ver credencial
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+            </a>
+          </article>
+
+          <article class="cert reveal" data-reveal="up" data-reveal-delay="400">
+            <div class="cert__top">
+              <span class="cert__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.5-1.5 7 5-3 5 3-1.5-7"/></svg>
+              </span>
+            </div>
+            <h3 class="cert__name">Soporte Manejo de Base de Datos SQL</h3>
+            <p class="cert__org">[Institución emisora]</p>
+            <a class="link-arrow" href="https://drive.google.com/file/d/1IeWEYjGOV6doV9ryQSokjuOJHgecdizv/view?usp=sharing" target="_blank" rel="noopener">Ver credencial
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+            </a>
+          </article>
+
+          <article class="cert reveal" data-reveal="up" data-reveal-delay="480">
+            <div class="cert__top">
+              <span class="cert__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.5-1.5 7 5-3 5 3-1.5-7"/></svg>
+              </span>
+            </div>
+            <h3 class="cert__name">Soporte de Manejo de Excel Básico</h3>
+            <p class="cert__org">[Institución emisora]</p>
+            <a class="link-arrow" href="https://drive.google.com/file/d/1xxvZ2jxR02q-qAHHgNkhACFqmj4UoPHf/view?usp=sharing" target="_blank" rel="noopener">Ver credencial
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+            </a>
+          </article>
+
+          <article class="cert reveal" data-reveal="up" data-reveal-delay="560">
+            <div class="cert__top">
+              <span class="cert__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.5-1.5 7 5-3 5 3-1.5-7"/></svg>
+              </span>
+            </div>
+            <h3 class="cert__name">Soporte de Manejo de Excel Intermedio</h3>
+            <p class="cert__org">[Institución emisora]</p>
+            <a class="link-arrow" href="https://drive.google.com/file/d/1eMFtXvc3EDENVrshSsYoEgz0nJJbT9A-/view?usp=sharing" target="_blank" rel="noopener">Ver credencial
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         07 · FORMACIÓN ACADÉMICA
+         ========================================================= -->
+    <section class="section section--line" id="formacion" aria-labelledby="edu-title">
+      <span class="section__ghost" aria-hidden="true">ACADEMIA</span>
+      <div class="container edu">
+        <div class="edu__aside">
+          <p class="index-label reveal" data-reveal="up"><span>07</span> — Academia</p>
+          <h2 class="section__title reveal" data-reveal="up" data-reveal-delay="60" id="edu-title">Formación<br />académica</h2>
+          <p class="edu__intro reveal" data-reveal="up" data-reveal-delay="120">
+            La base académica detrás del trabajo: fundamentos de desarrollo, bases de datos y
+            resolución de problemas.
+          </p>
+        </div>
+
+        <div class="edu__list">
+          <article class="edu-item reveal" data-reveal="up">
+            <div class="edu-item__head">
+              <h3>Bachiller Académico</h3>
+              <span class="edu-item__status">Graduado</span>
+            </div>
+            <p class="edu-item__org">Santiago Pérez</p>
+            <p class="edu-item__date">Finalización 2024</p>
+          </article>
+
+          <article class="edu-item reveal" data-reveal="up" data-reveal-delay="80">
+            <div class="edu-item__head">
+              <h3>Técnico en Programación de Software</h3>
+              <span class="edu-item__status">En curso</span>
+            </div>
+            <p class="edu-item__org">SENA</p>
+            <p class="edu-item__date">Finalización 07 de enero de 2027</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         08 · CONTACTO
+         ========================================================= -->
+    <section class="section contact" id="contacto" aria-labelledby="contact-title">
+      <span class="section__ghost" aria-hidden="true">CONTACTO</span>
+      <div class="container">
+        <!-- Objeto 3D de la sección: sobre que se abre -->
+        <div class="scene3d scene3d--contact" data-scene="envelope" data-tone="lime" aria-hidden="true">
+          <span class="scene3d__glow"></span>
+          <canvas></canvas>
+        </div>
+
+        <p class="index-label reveal" data-reveal="up"><span>08</span> — Contacto</p>
+        <h2 class="contact__title reveal" data-reveal="up" data-reveal-delay="60" id="contact-title">
+          ¿Construimos algo<br /><em>juntos</em>?
+        </h2>
+        <p class="contact__lead reveal" data-reveal="up" data-reveal-delay="120">
+          Estoy disponible para sumarme a un equipo de producto o para construir tu próximo
+          e-commerce, aplicación interna o juego. Si te gustó algún proyecto, escríbeme y te
+          cuento cómo lo hice.
+        </p>
+
+        <div class="contact__actions reveal" data-reveal="up" data-reveal-delay="180">
+          <a class="btn btn--dark btn--lg" href="mailto:mbordaborda@gmail.com">
+            <span>mbordaborda@gmail.com</span>
+            <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+          </a>
+          <button class="btn btn--ghost btn--lg" type="button" data-action="copy-email" data-email="mbordaborda@gmail.com" data-label="Copiar correo">
+            <span class="btn__text">Copiar correo</span>
+            <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="2"/><path d="M11 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h1"/></svg>
+          </button>
+        </div>
+
+        <div class="contact__grid">
+          <a class="contact__card reveal" data-reveal="up" data-reveal-delay="0" href="https://github.com/mbordaborda-ui" target="_blank" rel="noopener">
+            <span class="contact__k">GitHub</span>
+            <span class="contact__v">/mbordaborda-ui</span>
+            <svg class="contact__arrow" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+          </a>
+          <a class="contact__card reveal" data-reveal="up" data-reveal-delay="80" href="https://www.linkedin.com/in/miguel-angel-borda-angarita-1b5813333/" target="_blank" rel="noopener">
+            <span class="contact__k">LinkedIn</span>
+            <span class="contact__v">Ver perfil</span>
+            <svg class="contact__arrow" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+          </a>
+          <a class="contact__card reveal" data-reveal="up" data-reveal-delay="160" href="mailto:mbordaborda@gmail.com">
+            <span class="contact__k">Correo</span>
+            <span class="contact__v">mbordaborda@gmail.com</span>
+            <svg class="contact__arrow" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12 12 4M6 4h6v6"/></svg>
+          </a>
+          <a class="contact__card contact__card--btn reveal" data-reveal="up" data-reveal-delay="240" href="Miguel-Borda-CV-ATS.pdf" download="Miguel-Borda-CV-ATS.pdf">
+            <span class="contact__k">Hoja de vida</span>
+            <span class="contact__v">Descargar CV en PDF</span>
+            <svg class="contact__arrow" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8m0 0 3-3M8 10 5 7"/><path d="M3 12v1a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__name">Miguel Borda</span>
+        <span class="footer__role">Desarrollador de Software Full Stack</span>
+      </div>
+      <nav class="footer__nav" aria-label="Enlaces del pie de página">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="footer__socials">
+        <a class="icon-link icon-link--sm" href="https://github.com/mbordaborda-ui" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.9 1.56 2.36 1.11 2.93.85.09-.66.35-1.11.63-1.36-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.36 9.36 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+        </a>
+        <a class="icon-link icon-link--sm" href="https://www.linkedin.com/in/miguel-angel-borda-angarita-1b5813333/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.71h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.6c0-1.34-.02-3.06-1.9-3.06-1.9 0-2.2 1.45-2.2 2.96V21h-4V9Z"/></svg>
+        </a>
+        <a class="icon-link icon-link--sm" href="mailto:mbordaborda@gmail.com" aria-label="Correo electrónico">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Miguel Borda. Todos los derechos reservados.</p>
+      <p class="footer__note">Diseñado y desarrollado con atención al detalle.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MASCOTA ESFERA LIMA "dev" (estilo esfera de Las Vegas)
+       · Los ojos siguen el cursor · Expresiones · Movimiento
+       EDIT: cambia el texto del bocadillo (mascot__bubble)
+       ========================================================= -->
+  <button class="mascot" id="mascot" type="button" data-expression="serious" aria-label="Ir a la sección de contacto">
+    <span class="mascot__halo" aria-hidden="true"></span>
+    <span class="mascot__shadow" aria-hidden="true"></span>
+    <span class="mascot__globe">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <radialGradient id="mbBall" cx="34%" cy="28%" r="78%">
+            <stop offset="0" stop-color="#FBFFE4"/>
+            <stop offset="0.34" stop-color="#E8FB93"/>
+            <stop offset="0.68" stop-color="#CAF24B"/>
+            <stop offset="1" stop-color="#8FB71D"/>
+          </radialGradient>
+          <radialGradient id="mbShine" cx="31%" cy="25%" r="44%">
+            <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.98"/>
+            <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.35"/>
+            <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="mbInner" cx="70%" cy="82%" r="74%">
+            <stop offset="0.42" stop-color="#4E3B00" stop-opacity="0"/>
+            <stop offset="0.82" stop-color="#4E3B00" stop-opacity="0.24"/>
+            <stop offset="1" stop-color="#3A2C00" stop-opacity="0.55"/>
+          </radialGradient>
+          <linearGradient id="mbFloor" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0.55" stop-color="#3A2C00" stop-opacity="0"/>
+            <stop offset="1" stop-color="#3A2C00" stop-opacity="0.35"/>
+          </linearGradient>
+        </defs>
+
+        <circle cx="50" cy="50" r="48" fill="url(#mbBall)"/>
+        <circle cx="50" cy="50" r="48" fill="url(#mbFloor)"/>
+        <circle cx="50" cy="50" r="48" fill="url(#mbInner)"/>
+        <path d="M16 28a46 46 0 0 1 33-20" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" opacity="0.55"/>
+        <path d="M9 39a48 48 0 0 1 13-23" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.35"/>
+        <circle cx="50" cy="50" r="48" fill="url(#mbShine)"/>
+        <ellipse cx="31" cy="27" rx="6.5" ry="4" fill="#FFFFFF" opacity="0.9" transform="rotate(-28 31 27)"/>
+        <circle class="mascot__rage" cx="50" cy="50" r="48" fill="#FF4D3D"/>
+
+        <g class="mascot__eyeL">
+          <ellipse class="mascot__sclera" cx="36" cy="45" rx="9.6" ry="11.6" fill="#fff"/>
+          <circle class="mascot__pupil" cx="36" cy="47" r="5.1" fill="#221A0F"/>
+          <circle class="mascot__glint" cx="33" cy="42.4" r="2" fill="#fff"/>
+          <circle class="mascot__glint" cx="38.4" cy="50.6" r="1.1" fill="#fff" opacity="0.85"/>
+        </g>
+        <g class="mascot__eyeR">
+          <ellipse class="mascot__sclera" cx="64" cy="45" rx="9.6" ry="11.6" fill="#fff"/>
+          <circle class="mascot__pupil" cx="64" cy="47" r="5.1" fill="#221A0F"/>
+          <circle class="mascot__glint" cx="61" cy="42.4" r="2" fill="#fff"/>
+          <circle class="mascot__glint" cx="66.4" cy="50.6" r="1.1" fill="#fff" opacity="0.85"/>
+        </g>
+
+        <path class="mascot__brow mascot__brow--L" d="M28 31 L43 31"/>
+        <path class="mascot__brow mascot__brow--R" d="M57 31 L72 31"/>
+
+        <path class="mascot__lid mascot__lid--L" d="M27 46q9 9 18 0"/>
+        <path class="mascot__lid mascot__lid--R" d="M55 46q9 9 18 0"/>
+        <path class="mascot__lidhappy mascot__lidhappy--L" d="M27 47q9 -9 18 0"/>
+        <path class="mascot__lidhappy mascot__lidhappy--R" d="M55 47q9 -9 18 0"/>
+
+        <path class="mascot__mouth mascot__mouth--happy" d="M35 64q15 12 30 0" fill="none" stroke="#2A2118" stroke-width="3.6" stroke-linecap="round"/>
+        <path class="mascot__mouth mascot__mouth--line" d="M38 66h24" fill="none" stroke="#2A2118" stroke-width="3.4" stroke-linecap="round"/>
+        <path class="mascot__mouth mascot__mouth--big" d="M32 62q18 20 36 0q-18 10-36 0z" fill="#2A2118"/>
+        <ellipse class="mascot__mouth mascot__mouth--o" cx="50" cy="69" rx="4.4" ry="5.6" fill="#2A2118"/>
+        <g class="mascot__mouth mascot__mouth--laugh">
+          <path d="M31 61q19 23 38 0q-19 11-38 0z" fill="#2A2118"/>
+          <ellipse cx="50" cy="72" rx="7.5" ry="4.8" fill="#FF7A93"/>
+        </g>
+        <g class="mascot__mouth mascot__mouth--tongue">
+          <path d="M35 64q15 12 30 0" fill="none" stroke="#2A2118" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M45 68h10v6a5 5 0 0 1-10 0z" fill="#FF7A93"/>
+        </g>
+        <path class="mascot__mouth mascot__mouth--angry" d="M35 72q15 -12 30 0" fill="none" stroke="#2A2118" stroke-width="3.6" stroke-linecap="round"/>
+
+        <g class="mascot__glasses" fill="none" stroke="#2A2118" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="36" cy="45" r="13"/>
+          <circle cx="64" cy="45" r="13"/>
+          <path d="M49 45h2"/>
+          <path d="M23 43 12 40"/>
+          <path d="M77 43 88 40"/>
+        </g>
+        <path class="mascot__glassGlint" d="M29.5 39a9 9 0 0 1 7-3" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+        <path class="mascot__glassGlint" d="M57.5 39a9 9 0 0 1 7-3" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      </svg>
+    </span>
+    <span class="mascot__bubble">¿Trabajo con tu equipo?</span>
+    <span class="mascot__code mascot__code--1" aria-hidden="true">&lt;/&gt;</span>
+    <span class="mascot__code mascot__code--2" aria-hidden="true">{ }</span>
+    <span class="mascot__code mascot__code--3" aria-hidden="true">$_</span>
+  </button>
+
+  <!-- Volver arriba -->
+  <button class="to-top" id="to-top" type="button" aria-label="Volver arriba">
+    <svg viewBox="0 0 16 16" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3m0 0L3.5 7.5M8 3l4.5 4.5"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/laptop-3d.js?v=8" defer></script>
+  <script src="assets/js/intro.js?v=11" defer></script>
+  <script src="assets/js/main.js?v=14" defer></script>
+  <script src="assets/js/scene3d.js?v=3" defer></script>
+</body>
+</html>
